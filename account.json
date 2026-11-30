@@ -196,28 +196,48 @@
       "failed_breakdown": {
         "account": {
           "balance": 187.94488259805155,
-          "equity": 187.94488259805155,
+          "equity": 187.70250473142903,
           "peak": 205.42147379665846,
           "day_start": 190.7074953601,
           "day": "2026-11-30",
           "halted": false,
           "day_halt": false,
-          "positions": {},
-          "cursor": "2026-11-30 20:00:00+00:00"
+          "positions": {
+            "ETH/USD": {
+              "entry": 1620.98615,
+              "qty": 0.0763,
+              "stop": 1604.6214177344964,
+              "target": 1668.7777363968944,
+              "capital": 123.681243245,
+              "opened": "2026-11-30 20:15:00+00:00",
+              "reclaimed_low": 1618.32
+            }
+          },
+          "cursor": "2026-11-30 20:15:00+00:00"
         },
         "closed": 37,
         "start": "2026-11-14 14:45:00+00:00",
         "qualified": "2026-11-17 00:30:00+00:00",
         "validation": {
           "balance": 197.10319943011234,
-          "equity": 197.10319943011234,
+          "equity": 196.84906798411234,
           "peak": 200,
           "day_start": 200,
           "day": "2026-11-30",
           "halted": false,
           "day_halt": false,
-          "positions": {},
-          "cursor": "2026-11-30 20:00:00+00:00"
+          "positions": {
+            "ETH/USD": {
+              "entry": 1620.98615,
+              "qty": 0.08,
+              "stop": 1604.6214177344964,
+              "target": 1668.7777363968944,
+              "capital": 129.678892,
+              "opened": "2026-11-30 20:15:00+00:00",
+              "reclaimed_low": 1618.32
+            }
+          },
+          "cursor": "2026-11-30 20:15:00+00:00"
         },
         "validation_closed": 4
       },
@@ -336,8 +356,8 @@
         "validation_closed": 0
       }
     },
-    "turn": 6,
-    "minute": "2026-11-30 20:37:00+00:00",
+    "turn": 7,
+    "minute": "2026-11-30 20:38:00+00:00",
     "finalists": [
       "trend",
       "reversion",
