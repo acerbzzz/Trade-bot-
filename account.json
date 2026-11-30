@@ -196,28 +196,48 @@
       "failed_breakdown": {
         "account": {
           "balance": 188.7811935984257,
-          "equity": 188.7811935984257,
+          "equity": 188.3853482822993,
           "peak": 205.42147379665846,
           "day_start": 190.7074953601,
           "day": "2026-11-30",
           "halted": false,
           "day_halt": false,
-          "positions": {},
-          "cursor": "2026-11-30 19:00:00+00:00"
+          "positions": {
+            "BTC/USD": {
+              "entry": 58277.37797,
+              "qty": 0.0022400000000000002,
+              "stop": 57722.314022782404,
+              "target": 59912.402432885734,
+              "capital": 130.54132665280002,
+              "opened": "2026-11-30 19:15:00+00:00",
+              "reclaimed_low": 58219.0
+            }
+          },
+          "cursor": "2026-11-30 19:15:00+00:00"
         },
         "closed": 35,
         "start": "2026-11-14 14:45:00+00:00",
         "qualified": "2026-11-17 00:30:00+00:00",
         "validation": {
           "balance": 197.98007880310266,
-          "equity": 197.98007880310266,
+          "equity": 197.5647946544879,
           "peak": 200,
           "day_start": 200,
           "day": "2026-11-30",
           "halted": false,
           "day_halt": false,
-          "positions": {},
-          "cursor": "2026-11-30 19:00:00+00:00"
+          "positions": {
+            "BTC/USD": {
+              "entry": 58277.37797,
+              "qty": 0.00235,
+              "stop": 57722.314022782404,
+              "target": 59912.402432885734,
+              "capital": 136.9518382295,
+              "opened": "2026-11-30 19:15:00+00:00",
+              "reclaimed_low": 58219.0
+            }
+          },
+          "cursor": "2026-11-30 19:15:00+00:00"
         },
         "validation_closed": 2
       },
@@ -336,8 +356,8 @@
         "validation_closed": 0
       }
     },
-    "turn": 6,
-    "minute": "2026-11-30 19:37:00+00:00",
+    "turn": 7,
+    "minute": "2026-11-30 19:38:00+00:00",
     "finalists": [
       "trend",
       "reversion",
