@@ -235,26 +235,17 @@
       },
       "vwap_pullback": {
         "account": {
-          "balance": 184.99190481644104,
-          "equity": 184.71281068890022,
+          "balance": 184.62035011286105,
+          "equity": 184.62035011286105,
           "peak": 201.11243309711082,
           "day_start": 184.99190481644104,
           "day": "2026-11-30",
           "halted": false,
           "day_halt": false,
-          "positions": {
-            "ETH/USD": {
-              "entry": 1658.437382,
-              "qty": 0.0688,
-              "stop": 1640.4384024966268,
-              "target": 1710.4725941145823,
-              "capital": 114.1004918816,
-              "opened": "2026-11-30 00:45:00+00:00"
-            }
-          },
-          "cursor": "2026-11-30 01:15:00+00:00"
+          "positions": {},
+          "cursor": "2026-11-30 01:30:00+00:00"
         },
-        "closed": 47,
+        "closed": 48,
         "start": "2026-11-14 14:45:00+00:00"
       },
       "failed_breakdown": {
@@ -436,8 +427,8 @@
         "validation_closed": 2
       }
     },
-    "turn": 5,
-    "minute": "2026-11-30 01:48:00+00:00",
+    "turn": 6,
+    "minute": "2026-11-30 01:49:00+00:00",
     "finalists": [
       "trend",
       "reversion",
