@@ -262,26 +262,17 @@
       },
       "grok_supertrend": {
         "account": {
-          "balance": 204.61277631794525,
-          "equity": 203.64149116153925,
+          "balance": 203.52748188036585,
+          "equity": 203.52748188036585,
           "peak": 205.59774716153925,
           "day_start": 204.61277631794525,
           "day": "2026-11-30",
           "halted": false,
           "day_halt": false,
-          "positions": {
-            "BTC/USD": {
-              "entry": 59971.9862,
-              "qty": 0.0022600000000000003,
-              "stop": 59370.72888617104,
-              "target": 61729.6644864146,
-              "capital": 135.53668881200002,
-              "opened": "2026-11-30 00:00:00+00:00"
-            }
-          },
-          "cursor": "2026-11-30 07:30:00+00:00"
+          "positions": {},
+          "cursor": "2026-11-30 07:45:00+00:00"
         },
-        "closed": 18,
+        "closed": 19,
         "start": "2026-11-14 14:45:00+00:00",
         "qualified": "2026-11-15 18:15:00+00:00",
         "validation": {
@@ -293,7 +284,7 @@
           "halted": false,
           "day_halt": false,
           "positions": {},
-          "cursor": "2026-11-30 07:30:00+00:00"
+          "cursor": "2026-11-30 07:45:00+00:00"
         },
         "validation_closed": 0
       },
@@ -354,8 +345,8 @@
         "validation_closed": 0
       }
     },
-    "turn": 9,
-    "minute": "2026-11-30 08:04:00+00:00",
+    "turn": 10,
+    "minute": "2026-11-30 08:05:00+00:00",
     "finalists": [
       "trend",
       "reversion",

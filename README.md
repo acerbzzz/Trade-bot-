@@ -28,7 +28,7 @@ One independent paper trial per worker minute. Net P&L includes modeled costs.
 | failed_breakdown | 33 | $-9.29 | Yes | $+2.32 |
 | grok_pullback | 29 | $-17.93 | Pending | — |
 | grok_squeeze | 13 | $-9.87 | Pending | — |
-| grok_supertrend | 18 | $+4.61 | Yes | $+2.88 |
+| grok_supertrend | 19 | $+3.53 | Yes | $+2.88 |
 | grok_stochastic | 13 | $-4.39 | Yes | $+0.00 |
 | grok_confluence | 20 | $-1.88 | Yes | $-0.82 |
 
@@ -40,7 +40,7 @@ Started with $200 simulated USD. Entries and exits are modeled from candles. No 
 
 [Refresh history](https://github.com/acerbzzz/Trade-bot-/actions/workflows/forward-paper.yml)
 
-Last successful market check: **2026-11-30 08:04 UTC** · Target interval: 1 minute.
+Last successful market check: **2026-11-30 08:05 UTC** · Target interval: 1 minute.
 Worker started: **2026-11-30 08:00 UTC** · [Worker run](https://github.com/acerbzzz/Trade-bot-/actions/runs/46378079076) · [Restored checkpoint](https://github.com/acerbzzz/Trade-bot-/commit/8c923ec6dde8ad3fef0fcef6b9b4027848ba7317)
 
 [Open phone dashboard](https://ryans-paper-desk.enchantingchili2.chatgpt.site)
