@@ -1,6 +1,6 @@
 {
   "balance": 181.224168998106,
-  "equity": 181.22460784919988,
+  "equity": 181.2251298491999,
   "peak": 201.353627874134,
   "day_start": 181.224168998106,
   "day": "2026-11-30",
@@ -17,7 +17,7 @@
       "strategy": "momentum"
     }
   },
-  "cursor": "2026-11-30 00:45:00+00:00",
+  "cursor": "2026-11-30 01:00:00+00:00",
   "settings": {
     "mode": "paper",
     "strategy": "trend",
@@ -62,17 +62,13 @@
     }
   },
   "signals": {
-    "BTC/USD": true,
-    "ETH/USD": true
+    "BTC/USD": false,
+    "ETH/USD": false
   },
   "closed": 58,
   "strategy_signals": {
-    "BTC/USD": [
-      "trend"
-    ],
-    "ETH/USD": [
-      "trend"
-    ]
+    "BTC/USD": [],
+    "ETH/USD": []
   },
   "strategy_trials": {
     "start": "2026-11-14 14:45:00+00:00",
@@ -281,7 +277,7 @@
           "halted": false,
           "day_halt": false,
           "positions": {},
-          "cursor": "2026-11-30 00:45:00+00:00"
+          "cursor": "2026-11-30 01:00:00+00:00"
         },
         "closed": 28,
         "start": "2026-11-14 14:45:00+00:00"
@@ -422,8 +418,8 @@
         "validation_closed": 2
       }
     },
-    "turn": 7,
-    "minute": "2026-11-30 01:14:00+00:00",
+    "turn": 8,
+    "minute": "2026-11-30 01:15:00+00:00",
     "finalists": [
       "trend",
       "reversion",
