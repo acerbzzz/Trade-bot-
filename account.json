@@ -196,28 +196,48 @@
       "failed_breakdown": {
         "account": {
           "balance": 188.2811992123121,
-          "equity": 188.2811992123121,
+          "equity": 188.0521035935447,
           "peak": 205.42147379665846,
           "day_start": 190.7074953601,
           "day": "2026-11-30",
           "halted": false,
           "day_halt": false,
-          "positions": {},
-          "cursor": "2026-11-30 19:30:00+00:00"
+          "positions": {
+            "BTC/USD": {
+              "entry": 58101.02508,
+              "qty": 0.00231,
+              "stop": 57565.66381938891,
+              "target": 59686.057794829976,
+              "capital": 134.2133679348,
+              "opened": "2026-11-30 19:45:00+00:00",
+              "reclaimed_low": 58045.1
+            }
+          },
+          "cursor": "2026-11-30 19:45:00+00:00"
         },
         "closed": 36,
         "start": "2026-11-14 14:45:00+00:00",
         "qualified": "2026-11-17 00:30:00+00:00",
         "validation": {
           "balance": 197.45553112124242,
-          "equity": 197.45553112124242,
+          "equity": 197.2155261872956,
           "peak": 200,
           "day_start": 200,
           "day": "2026-11-30",
           "halted": false,
           "day_halt": false,
-          "positions": {},
-          "cursor": "2026-11-30 19:30:00+00:00"
+          "positions": {
+            "BTC/USD": {
+              "entry": 58101.02508,
+              "qty": 0.0024200000000000003,
+              "stop": 57565.66381938891,
+              "target": 59686.057794829976,
+              "capital": 140.6044806936,
+              "opened": "2026-11-30 19:45:00+00:00",
+              "reclaimed_low": 58045.1
+            }
+          },
+          "cursor": "2026-11-30 19:45:00+00:00"
         },
         "validation_closed": 3
       },
@@ -336,8 +356,8 @@
         "validation_closed": 0
       }
     },
-    "turn": 6,
-    "minute": "2026-11-30 20:01:00+00:00",
+    "turn": 7,
+    "minute": "2026-11-30 20:02:00+00:00",
     "finalists": [
       "trend",
       "reversion",
