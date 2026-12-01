@@ -224,28 +224,48 @@
       "failed_breakdown": {
         "account": {
           "balance": 191.46587614786856,
-          "equity": 191.46587614786856,
+          "equity": 191.41911473949958,
           "peak": 205.42147379665846,
           "day_start": 191.46587614786856,
           "day": "2026-12-01",
           "halted": false,
           "day_halt": false,
-          "positions": {},
-          "cursor": "2026-12-01 22:45:00+00:00"
+          "positions": {
+            "ETH/USD": {
+              "entry": 1662.0684709999998,
+              "qty": 0.078,
+              "stop": 1645.806641564555,
+              "target": 1709.7775492931462,
+              "capital": 129.641340738,
+              "opened": "2026-12-01 23:00:00+00:00",
+              "reclaimed_low": 1650.2
+            }
+          },
+          "cursor": "2026-12-01 23:00:00+00:00"
         },
         "closed": 38,
         "start": "2026-11-14 14:45:00+00:00",
         "qualified": "2026-11-17 00:30:00+00:00",
         "validation": {
           "balance": 200,
-          "equity": 200,
+          "equity": 199.95120027383032,
           "peak": 200,
           "day_start": 200,
           "day": "2026-12-01",
           "halted": false,
           "day_halt": false,
-          "positions": {},
-          "cursor": "2026-12-01 22:45:00+00:00"
+          "positions": {
+            "ETH/USD": {
+              "entry": 1662.0684709999998,
+              "qty": 0.0814,
+              "stop": 1645.806641564555,
+              "target": 1709.7775492931462,
+              "capital": 135.2923735394,
+              "opened": "2026-12-01 23:00:00+00:00",
+              "reclaimed_low": 1650.2
+            }
+          },
+          "cursor": "2026-12-01 23:00:00+00:00"
         },
         "validation_closed": 0
       },
@@ -364,8 +384,8 @@
         "validation_closed": 1
       }
     },
-    "turn": 6,
-    "minute": "2026-12-01 23:25:00+00:00",
+    "turn": 7,
+    "minute": "2026-12-01 23:26:00+00:00",
     "finalists": [
       "trend",
       "reversion",
