@@ -197,51 +197,31 @@
       },
       "failed_breakdown": {
         "account": {
-          "balance": 190.02995370303896,
-          "equity": 189.47893669554477,
+          "balance": 189.3427105143121,
+          "equity": 189.3427105143121,
           "peak": 205.42147379665846,
           "day_start": 191.35749473949957,
           "day": "2026-12-02",
           "halted": false,
           "day_halt": false,
-          "positions": {
-            "BTC/USD": {
-              "entry": 59114.92915999999,
-              "qty": 0.00299,
-              "stop": 58715.59622656098,
-              "target": 60364.30394570491,
-              "capital": 176.75363818839998,
-              "opened": "2026-12-02 22:00:00+00:00",
-              "reclaimed_low": 59075.0
-            }
-          },
-          "cursor": "2026-12-02 23:00:00+00:00"
+          "positions": {},
+          "cursor": "2026-12-02 23:15:00+00:00"
         },
-        "closed": 39,
+        "closed": 40,
         "start": "2026-11-14 14:45:00+00:00",
         "qualified": "2026-11-17 00:30:00+00:00",
         "validation": {
-          "balance": 197.53835202196248,
-          "equity": 196.9652206195187,
+          "balance": 196.8235271667984,
+          "equity": 196.8235271667984,
           "peak": 201.55756713907522,
           "day_start": 200,
           "day": "2026-12-02",
           "halted": false,
           "day_halt": false,
-          "positions": {
-            "BTC/USD": {
-              "entry": 59114.92915999999,
-              "qty": 0.0031100000000000004,
-              "stop": 58715.59622656098,
-              "target": 60364.30394570491,
-              "capital": 183.8474296876,
-              "opened": "2026-12-02 22:00:00+00:00",
-              "reclaimed_low": 59075.0
-            }
-          },
-          "cursor": "2026-12-02 23:00:00+00:00"
+          "positions": {},
+          "cursor": "2026-12-02 23:15:00+00:00"
         },
-        "validation_closed": 2
+        "validation_closed": 3
       },
       "grok_pullback": {
         "account": {
@@ -358,8 +338,8 @@
         "validation_closed": 1
       }
     },
-    "turn": 6,
-    "minute": "2026-12-02 23:37:00+00:00",
+    "turn": 7,
+    "minute": "2026-12-02 23:38:00+00:00",
     "finalists": [
       "trend",
       "reversion",
