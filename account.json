@@ -129,7 +129,7 @@
           "halted": false,
           "day_halt": false,
           "positions": {},
-          "cursor": "2026-12-02 18:45:00+00:00"
+          "cursor": "2026-12-02 19:00:00+00:00"
         },
         "closed": 25
       },
@@ -358,8 +358,8 @@
         "validation_closed": 1
       }
     },
-    "turn": 2,
-    "minute": "2026-12-02 19:21:00+00:00",
+    "turn": 3,
+    "minute": "2026-12-02 19:22:00+00:00",
     "finalists": [
       "trend",
       "reversion",
