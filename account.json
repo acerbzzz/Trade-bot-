@@ -213,7 +213,7 @@
           "halted": false,
           "day_halt": false,
           "positions": {},
-          "cursor": "2026-12-03 23:00:00+00:00"
+          "cursor": "2026-12-03 23:15:00+00:00"
         },
         "closed": 9,
         "start": "2026-11-14 14:45:00+00:00",
@@ -221,7 +221,7 @@
           "BTC/USD": 65860.0,
           "ETH/USD": 1852.51
         },
-        "benchmark_equity": 168.68178797272662
+        "benchmark_equity": 166.86864926348238
       },
       "vwap_pullback": {
         "account": {
@@ -399,8 +399,8 @@
         "validation_closed": 0
       }
     },
-    "turn": 4,
-    "minute": "2026-12-03 23:35:00+00:00",
+    "turn": 5,
+    "minute": "2026-12-03 23:36:00+00:00",
     "finalists": [
       "trend",
       "reversion",
