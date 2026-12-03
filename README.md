@@ -2,7 +2,7 @@
 
 **Monitoring** · Kraken spot · 15-minute candles
 
-Latest completed candle ended **2026-12-03 01:30 UTC**.
+Latest completed candle ended **2026-12-03 01:45 UTC**.
 
 | Paper equity | Open positions | Closed trades |
 |---:|---:|---:|
@@ -10,8 +10,8 @@ Latest completed candle ended **2026-12-03 01:30 UTC**.
 
 | Market | Last close | Trend | Mean reversion | Breakout | Momentum |
 |---|---:|---|---|---|---|
-| BTC/USD | $59,294.20 | Waiting | Waiting | Waiting | Waiting |
-| ETH/USD | $1,660.25 | Waiting | Waiting | Waiting | Waiting |
+| BTC/USD | $59,460.30 | Waiting | Waiting | Waiting | Waiting |
+| ETH/USD | $1,666.18 | Waiting | Waiting | Waiting | Waiting |
 
 ## Strategy trials
 
@@ -20,7 +20,7 @@ One independent paper trial per worker minute. Net P&L includes modeled costs.
 | Strategy | Closed | Realized P&L | Shortlisted | Next-day validation P&L |
 |---|---:|---:|---|---:|
 | trend | 20 | $-7.01 | Yes | $-2.11 |
-| reversion | 33 | $-1.14 | Yes | $-0.08 |
+| reversion | 34 | $+0.01 | Yes | $-0.08 |
 | breakout | 25 | $-5.77 | Pending | — |
 | momentum | 32 | $-11.68 | Yes | $+0.40 |
 | relative_strength | 9 | $-3.02 | Pending | — |
@@ -40,7 +40,7 @@ Started with $200 simulated USD. Entries and exits are modeled from candles. No 
 
 [Refresh history](https://github.com/acerbzzz/Trade-bot-/actions/workflows/forward-paper.yml)
 
-Last successful market check: **2026-12-03 01:44 UTC** · Target interval: 1 minute.
+Last successful market check: **2026-12-03 01:45 UTC** · Target interval: 1 minute.
 Worker started: **2026-12-03 00:32 UTC** · [Worker run](https://github.com/acerbzzz/Trade-bot-/actions/runs/47003975510) · [Restored checkpoint](https://github.com/acerbzzz/Trade-bot-/commit/9df031aabbac87caba2e0b6db078d73f7bfddc30)
 
 [Open phone dashboard](https://ryans-paper-desk.enchantingchili2.chatgpt.site)
