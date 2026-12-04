@@ -346,53 +346,35 @@
       },
       "grok_confluence": {
         "account": {
-          "balance": 198.3804394211549,
-          "equity": 197.08809872609692,
+          "balance": 197.03615057251312,
+          "equity": 197.03615057251312,
           "peak": 205.561369035196,
           "day_start": 199.49412140027093,
           "day": "2026-12-04",
           "halted": false,
           "day_halt": false,
-          "positions": {
-            "BTC/USD": {
-              "entry": 52268.675899999995,
-              "qty": 0.00124,
-              "stop": 51136.08826447106,
-              "target": 55321.528936611474,
-              "capital": 64.813158116,
-              "opened": "2026-12-04 12:30:00+00:00"
-            }
-          },
-          "cursor": "2026-12-04 14:30:00+00:00"
+          "positions": {},
+          "cursor": "2026-12-04 14:45:00+00:00"
         },
-        "closed": 24,
+        "closed": 25,
         "start": "2026-11-14 14:45:00+00:00",
         "qualified": "2026-11-21 13:30:00+00:00",
         "validation": {
-          "balance": 198.884026494178,
-          "equity": 197.59168579912,
+          "balance": 197.5397376455362,
+          "equity": 197.5397376455362,
           "peak": 200,
           "day_start": 200,
           "day": "2026-12-04",
           "halted": false,
           "day_halt": false,
-          "positions": {
-            "BTC/USD": {
-              "entry": 52268.675899999995,
-              "qty": 0.00124,
-              "stop": 51136.08826447106,
-              "target": 55321.528936611474,
-              "capital": 64.813158116,
-              "opened": "2026-12-04 12:30:00+00:00"
-            }
-          },
-          "cursor": "2026-12-04 14:30:00+00:00"
+          "positions": {},
+          "cursor": "2026-12-04 14:45:00+00:00"
         },
-        "validation_closed": 1
+        "validation_closed": 2
       }
     },
-    "turn": 11,
-    "minute": "2026-12-04 15:07:00+00:00",
+    "turn": 0,
+    "minute": "2026-12-04 15:08:00+00:00",
     "finalists": [
       "trend",
       "reversion",
