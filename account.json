@@ -75,7 +75,7 @@
           "halted": false,
           "day_halt": false,
           "positions": {},
-          "cursor": "2026-12-04 11:45:00+00:00"
+          "cursor": "2026-12-04 12:00:00+00:00"
         },
         "closed": 21,
         "qualified": "2026-11-22 12:15:00+00:00",
@@ -88,7 +88,7 @@
           "halted": false,
           "day_halt": false,
           "positions": {},
-          "cursor": "2026-12-04 11:45:00+00:00"
+          "cursor": "2026-12-04 12:00:00+00:00"
         },
         "validation_closed": 0
       },
@@ -375,8 +375,8 @@
         "validation_closed": 1
       }
     },
-    "turn": 0,
-    "minute": "2026-12-04 12:20:00+00:00",
+    "turn": 1,
+    "minute": "2026-12-04 12:21:00+00:00",
     "finalists": [
       "trend",
       "reversion",
