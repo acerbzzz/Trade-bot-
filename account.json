@@ -7,7 +7,7 @@
   "halted": false,
   "day_halt": false,
   "positions": {},
-  "cursor": "2026-12-06 12:15:00+00:00",
+  "cursor": "2026-12-06 12:30:00+00:00",
   "settings": {
     "mode": "paper",
     "strategy": "trend",
@@ -60,7 +60,10 @@
     "BTC/USD": [
       "breakout"
     ],
-    "ETH/USD": []
+    "ETH/USD": [
+      "breakout",
+      "momentum"
+    ]
   },
   "strategy_trials": {
     "start": "2026-11-14 14:45:00+00:00",
@@ -253,7 +256,7 @@
       "grok_pullback": {
         "account": {
           "balance": 180.53983862073454,
-          "equity": 181.17402670109163,
+          "equity": 181.78512070109164,
           "peak": 200,
           "day_start": 180.53983862073454,
           "day": "2026-12-06",
@@ -269,7 +272,7 @@
               "opened": "2026-12-06 05:15:00+00:00"
             }
           },
-          "cursor": "2026-12-06 12:15:00+00:00"
+          "cursor": "2026-12-06 12:30:00+00:00"
         },
         "closed": 37,
         "start": "2026-11-14 14:45:00+00:00"
@@ -383,8 +386,8 @@
         "validation_closed": 0
       }
     },
-    "turn": 7,
-    "minute": "2026-12-06 12:44:00+00:00",
+    "turn": 8,
+    "minute": "2026-12-06 12:45:00+00:00",
     "finalists": [
       "trend",
       "reversion",
