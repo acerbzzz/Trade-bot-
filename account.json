@@ -119,26 +119,17 @@
       },
       "breakout": {
         "account": {
-          "balance": 191.38203540094239,
-          "equity": 192.8169071683,
+          "balance": 192.766825662826,
+          "equity": 192.766825662826,
           "peak": 201.33761138322504,
           "day_start": 191.38203540094239,
           "day": "2026-12-06",
           "halted": false,
           "day_halt": false,
-          "positions": {
-            "ETH/USD": {
-              "entry": 1368.690484,
-              "qty": 0.0572,
-              "stop": 1345.3730559575208,
-              "target": 1432.785896998716,
-              "capital": 78.2890956848,
-              "opened": "2026-12-06 03:00:00+00:00"
-            }
-          },
-          "cursor": "2026-12-06 08:15:00+00:00"
+          "positions": {},
+          "cursor": "2026-12-06 08:30:00+00:00"
         },
-        "closed": 28
+        "closed": 29
       },
       "momentum": {
         "account": {
@@ -354,8 +345,8 @@
         "validation_closed": 0
       }
     },
-    "turn": 2,
-    "minute": "2026-12-06 08:51:00+00:00",
+    "turn": 3,
+    "minute": "2026-12-06 08:52:00+00:00",
     "finalists": [
       "trend",
       "reversion",
