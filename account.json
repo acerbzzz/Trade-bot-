@@ -124,26 +124,17 @@
       },
       "breakout": {
         "account": {
-          "balance": 192.766825662826,
-          "equity": 194.8398521680029,
+          "balance": 196.37507415281348,
+          "equity": 196.37507415281348,
           "peak": 201.33761138322504,
           "day_start": 191.38203540094239,
           "day": "2026-12-06",
           "halted": false,
           "day_halt": false,
-          "positions": {
-            "BTC/USD": {
-              "entry": 44598.07541,
-              "qty": 0.0018200000000000002,
-              "stop": 43862.43617112537,
-              "target": 46626.241683924694,
-              "capital": 81.1684972462,
-              "opened": "2026-12-06 10:00:00+00:00"
-            }
-          },
-          "cursor": "2026-12-06 12:15:00+00:00"
+          "positions": {},
+          "cursor": "2026-12-06 12:30:00+00:00"
         },
-        "closed": 29
+        "closed": 30
       },
       "momentum": {
         "account": {
@@ -377,8 +368,8 @@
         "validation_closed": 0
       }
     },
-    "turn": 2,
-    "minute": "2026-12-06 12:51:00+00:00",
+    "turn": 3,
+    "minute": "2026-12-06 12:52:00+00:00",
     "finalists": [
       "trend",
       "reversion",
