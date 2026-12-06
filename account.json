@@ -330,7 +330,7 @@
           "halted": false,
           "day_halt": false,
           "positions": {},
-          "cursor": "2026-12-06 02:45:00+00:00"
+          "cursor": "2026-12-06 03:00:00+00:00"
         },
         "closed": 26,
         "start": "2026-11-14 14:45:00+00:00",
@@ -344,13 +344,13 @@
           "halted": false,
           "day_halt": false,
           "positions": {},
-          "cursor": "2026-12-06 02:45:00+00:00"
+          "cursor": "2026-12-06 03:00:00+00:00"
         },
         "validation_closed": 0
       }
     },
-    "turn": 11,
-    "minute": "2026-12-06 03:24:00+00:00",
+    "turn": 0,
+    "minute": "2026-12-06 03:25:00+00:00",
     "finalists": [
       "trend",
       "reversion",
