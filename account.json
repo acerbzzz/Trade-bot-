@@ -7,7 +7,7 @@
   "halted": false,
   "day_halt": false,
   "positions": {},
-  "cursor": "2026-12-06 21:15:00+00:00",
+  "cursor": "2026-12-06 21:30:00+00:00",
   "settings": {
     "mode": "paper",
     "strategy": "trend",
@@ -224,7 +224,7 @@
       "grok_pullback": {
         "account": {
           "balance": 180.71010001115573,
-          "equity": 180.67009191241644,
+          "equity": 180.60983691241643,
           "peak": 200,
           "day_start": 180.53983862073454,
           "day": "2026-12-06",
@@ -240,7 +240,7 @@
               "opened": "2026-12-06 19:00:00+00:00"
             }
           },
-          "cursor": "2026-12-06 21:15:00+00:00"
+          "cursor": "2026-12-06 21:30:00+00:00"
         },
         "closed": 39,
         "start": "2026-11-14 14:45:00+00:00"
@@ -363,8 +363,8 @@
         "validation_closed": 1
       }
     },
-    "turn": 7,
-    "minute": "2026-12-06 21:44:00+00:00",
+    "turn": 8,
+    "minute": "2026-12-06 21:45:00+00:00",
     "finalists": [
       "trend",
       "reversion",
