@@ -239,17 +239,17 @@
       },
       "grok_squeeze": {
         "account": {
-          "balance": 195.3007403075912,
-          "equity": 195.3007403075912,
+          "balance": 194.3161007214841,
+          "equity": 194.3161007214841,
           "peak": 200.1214139530808,
-          "day_start": 191.70980266033925,
-          "day": "2026-12-07",
+          "day_start": 194.3161007214841,
+          "day": "2026-12-08",
           "halted": false,
           "day_halt": false,
           "positions": {},
-          "cursor": "2026-12-07 15:45:00+00:00"
+          "cursor": "2026-12-08 00:30:00+00:00"
         },
-        "closed": 18,
+        "closed": 19,
         "start": "2026-11-14 14:45:00+00:00"
       },
       "grok_supertrend": {
@@ -355,8 +355,8 @@
         "validation_closed": 0
       }
     },
-    "turn": 8,
-    "minute": "2026-12-08 00:48:00+00:00",
+    "turn": 9,
+    "minute": "2026-12-08 00:49:00+00:00",
     "finalists": [
       "trend",
       "reversion",
