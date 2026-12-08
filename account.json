@@ -369,8 +369,8 @@
         "validation_closed": 0
       }
     },
-    "turn": 11,
-    "minute": "2026-12-08 05:27:00+00:00",
+    "turn": 0,
+    "minute": "2026-12-08 05:28:00+00:00",
     "finalists": [
       "trend",
       "reversion",
