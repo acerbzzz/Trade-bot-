@@ -22,7 +22,7 @@ One independent paper trial per worker minute. Net P&L includes modeled costs.
 | trend | 24 | $-9.70 | Yes | $-0.64 |
 | reversion | 46 | $-6.89 | Yes | $+1.27 |
 | breakout | 32 | $-3.49 | Pending | — |
-| momentum | 41 | $-9.46 | Yes | $-0.75 |
+| momentum | 42 | $-10.18 | Yes | $-0.75 |
 | relative_strength | 11 | $-0.84 | Yes | — |
 | vwap_pullback | 56 | $-19.00 | Pending | — |
 | failed_breakdown | 46 | $-15.12 | Yes | $-0.08 |
@@ -40,7 +40,7 @@ Started with $200 simulated USD. Entries and exits are modeled from candles. No 
 
 [Refresh history](https://github.com/acerbzzz/Trade-bot-/actions/workflows/forward-paper.yml)
 
-Last successful market check: **2026-12-08 10:19 UTC** · Target interval: 1 minute.
+Last successful market check: **2026-12-08 10:20 UTC** · Target interval: 1 minute.
 Worker started: **2026-12-08 09:47 UTC** · [Worker run](https://github.com/acerbzzz/Trade-bot-/actions/runs/48033003316) · [Restored checkpoint](https://github.com/acerbzzz/Trade-bot-/commit/d19a76a274ba3f37841c435d2303a4735e6f3c55)
 
 [Open phone dashboard](https://ryans-paper-desk.enchantingchili2.chatgpt.site)
