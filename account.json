@@ -7,7 +7,7 @@
   "halted": false,
   "day_halt": false,
   "positions": {},
-  "cursor": "2026-12-09 07:00:00+00:00",
+  "cursor": "2026-12-09 07:15:00+00:00",
   "settings": {
     "mode": "paper",
     "strategy": "trend",
@@ -53,14 +53,14 @@
   },
   "signals": {
     "BTC/USD": false,
-    "ETH/USD": false
+    "ETH/USD": true
   },
   "closed": 67,
   "strategy_signals": {
-    "BTC/USD": [
-      "breakout"
-    ],
-    "ETH/USD": []
+    "BTC/USD": [],
+    "ETH/USD": [
+      "trend"
+    ]
   },
   "strategy_trials": {
     "start": "2026-11-14 14:45:00+00:00",
@@ -94,48 +94,30 @@
       },
       "reversion": {
         "account": {
-          "balance": 193.42572055284296,
-          "equity": 195.86715947558227,
+          "balance": 195.7709361985096,
+          "equity": 195.7709361985096,
           "peak": 201.49182356990815,
           "day_start": 193.42572055284296,
           "day": "2026-12-09",
           "halted": false,
           "day_halt": false,
-          "positions": {
-            "ETH/USD": {
-              "entry": 1404.131113,
-              "qty": 0.0878,
-              "stop": 1389.4249081121807,
-              "target": 1446.855611254809,
-              "capital": 123.28271172139999,
-              "opened": "2026-12-09 03:30:00+00:00"
-            }
-          },
-          "cursor": "2026-12-09 07:00:00+00:00"
+          "positions": {},
+          "cursor": "2026-12-09 07:15:00+00:00"
         },
-        "closed": 47,
+        "closed": 48,
         "qualified": "2026-11-17 11:45:00+00:00",
         "validation": {
-          "balance": 200,
-          "equity": 202.52485938706982,
-          "peak": 202.52485938706982,
+          "balance": 202.4253482987076,
+          "equity": 202.4253482987076,
+          "peak": 202.52939938706982,
           "day_start": 200,
           "day": "2026-12-09",
           "halted": false,
           "day_halt": false,
-          "positions": {
-            "ETH/USD": {
-              "entry": 1404.131113,
-              "qty": 0.0908,
-              "stop": 1389.4249081121807,
-              "target": 1446.855611254809,
-              "capital": 127.4951050604,
-              "opened": "2026-12-09 03:30:00+00:00"
-            }
-          },
-          "cursor": "2026-12-09 07:00:00+00:00"
+          "positions": {},
+          "cursor": "2026-12-09 07:15:00+00:00"
         },
-        "validation_closed": 0
+        "validation_closed": 1
       },
       "breakout": {
         "account": {
@@ -369,8 +351,8 @@
         "validation_closed": 0
       }
     },
-    "turn": 1,
-    "minute": "2026-12-09 07:29:00+00:00",
+    "turn": 2,
+    "minute": "2026-12-09 07:30:00+00:00",
     "finalists": [
       "trend",
       "reversion",
