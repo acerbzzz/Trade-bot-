@@ -188,7 +188,7 @@
           "halted": false,
           "day_halt": false,
           "positions": {},
-          "cursor": "2026-12-09 01:30:00+00:00"
+          "cursor": "2026-12-09 01:45:00+00:00"
         },
         "closed": 11,
         "start": "2026-11-14 14:45:00+00:00",
@@ -196,7 +196,7 @@
           "BTC/USD": 65860.0,
           "ETH/USD": 1852.51
         },
-        "benchmark_equity": 148.7798860958087,
+        "benchmark_equity": 149.54789033333336,
         "qualified": "2026-12-07 06:30:00+00:00",
         "validation": {
           "balance": 200,
@@ -207,7 +207,7 @@
           "halted": false,
           "day_halt": false,
           "positions": {},
-          "cursor": "2026-12-09 01:30:00+00:00"
+          "cursor": "2026-12-09 01:45:00+00:00"
         },
         "validation_closed": 0
       },
@@ -387,8 +387,8 @@
         "validation_closed": 0
       }
     },
-    "turn": 4,
-    "minute": "2026-12-09 02:08:00+00:00",
+    "turn": 5,
+    "minute": "2026-12-09 02:09:00+00:00",
     "finalists": [
       "trend",
       "reversion",
