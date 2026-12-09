@@ -2,7 +2,7 @@
 
 **Monitoring** · Kraken spot · 15-minute candles
 
-Latest completed candle ended **2026-12-09 15:15 UTC**.
+Latest completed candle ended **2026-12-09 15:30 UTC**.
 
 | Paper equity | Open positions | Closed trades |
 |---:|---:|---:|
@@ -10,8 +10,8 @@ Latest completed candle ended **2026-12-09 15:15 UTC**.
 
 | Market | Last close | Trend | Mean reversion | Breakout | Momentum |
 |---|---:|---|---|---|---|
-| BTC/USD | $50,559.00 | Waiting | Waiting | Waiting | Waiting |
-| ETH/USD | $1,526.77 | Waiting | Waiting | Entry signal | Waiting |
+| BTC/USD | $50,650.00 | Waiting | Waiting | Waiting | Waiting |
+| ETH/USD | $1,524.19 | Waiting | Waiting | Waiting | Waiting |
 
 ## Strategy trials
 
@@ -40,7 +40,7 @@ Started with $200 simulated USD. Entries and exits are modeled from candles. No 
 
 [Refresh history](https://github.com/acerbzzz/Trade-bot-/actions/workflows/forward-paper.yml)
 
-Last successful market check: **2026-12-09 15:29 UTC** · Target interval: 1 minute.
+Last successful market check: **2026-12-09 15:30 UTC** · Target interval: 1 minute.
 Worker started: **2026-12-09 14:18 UTC** · [Worker run](https://github.com/acerbzzz/Trade-bot-/actions/runs/48322247792) · [Restored checkpoint](https://github.com/acerbzzz/Trade-bot-/commit/fb4972b9a4387c6688545fe19080bddadbb35d5c)
 
 [Open phone dashboard](https://ryans-paper-desk.enchantingchili2.chatgpt.site)
