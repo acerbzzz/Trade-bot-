@@ -7,7 +7,7 @@
   "halted": false,
   "day_halt": false,
   "positions": {},
-  "cursor": "2026-12-10 02:45:00+00:00",
+  "cursor": "2026-12-10 09:45:00+00:00",
   "settings": {
     "mode": "paper",
     "strategy": "trend",
@@ -292,7 +292,7 @@
           "halted": false,
           "day_halt": false,
           "positions": {},
-          "cursor": "2026-12-10 02:30:00+00:00"
+          "cursor": "2026-12-10 09:45:00+00:00"
         },
         "closed": 31,
         "start": "2026-11-14 14:45:00+00:00",
@@ -306,9 +306,10 @@
           "halted": false,
           "day_halt": false,
           "positions": {},
-          "cursor": "2026-12-10 02:30:00+00:00"
+          "cursor": "2026-12-10 09:45:00+00:00"
         },
-        "validation_closed": 1
+        "validation_closed": 1,
+        "validation_pnl": 3.736591610305169
       },
       "grok_stochastic": {
         "account": {
@@ -367,8 +368,8 @@
         "validation_closed": 1
       }
     },
-    "turn": 9,
-    "minute": "2026-12-10 03:01:00+00:00",
+    "turn": 10,
+    "minute": "2026-12-10 10:00:00+00:00",
     "finalists": [
       "trend",
       "reversion",
