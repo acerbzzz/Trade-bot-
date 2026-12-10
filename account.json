@@ -216,14 +216,14 @@
           "halted": false,
           "day_halt": false,
           "positions": {},
-          "cursor": "2026-12-10 17:45:00+00:00"
+          "cursor": "2026-12-10 18:00:00+00:00"
         },
         "closed": 47,
         "start": "2026-11-14 14:45:00+00:00",
         "qualified": "2026-11-17 00:30:00+00:00",
         "validation": {
           "balance": 198.50588366052418,
-          "equity": 198.48405115713248,
+          "equity": 198.4883951571325,
           "peak": 200,
           "day_start": 200,
           "day": "2026-12-10",
@@ -240,7 +240,7 @@
               "reclaimed_low": 47171.7
             }
           },
-          "cursor": "2026-12-10 17:45:00+00:00"
+          "cursor": "2026-12-10 18:00:00+00:00"
         },
         "validation_closed": 1
       },
@@ -359,8 +359,8 @@
         "validation_closed": 0
       }
     },
-    "turn": 6,
-    "minute": "2026-12-10 18:20:00+00:00",
+    "turn": 7,
+    "minute": "2026-12-10 18:21:00+00:00",
     "finalists": [
       "trend",
       "reversion",
