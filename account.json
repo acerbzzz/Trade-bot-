@@ -188,8 +188,8 @@
       "relative_strength": {
         "account": {
           "balance": 197.670888486224,
-          "equity": 200.8237837745717,
-          "peak": 200.88453977457172,
+          "equity": 201.4057237745717,
+          "peak": 201.4057237745717,
           "day_start": 197.670888486224,
           "day": "2026-12-12",
           "halted": false,
@@ -204,7 +204,7 @@
               "opened": "2026-12-12 00:00:00+00:00"
             }
           },
-          "cursor": "2026-12-12 13:45:00+00:00"
+          "cursor": "2026-12-12 14:00:00+00:00"
         },
         "closed": 12,
         "start": "2026-11-14 14:45:00+00:00",
@@ -212,7 +212,7 @@
           "BTC/USD": 65860.0,
           "ETH/USD": 1852.51
         },
-        "benchmark_equity": 151.59395272721522,
+        "benchmark_equity": 152.07427960506197,
         "qualified": "2026-12-07 06:30:00+00:00",
         "validation": {
           "balance": 200,
@@ -223,7 +223,7 @@
           "halted": false,
           "day_halt": false,
           "positions": {},
-          "cursor": "2026-12-12 13:45:00+00:00"
+          "cursor": "2026-12-12 14:00:00+00:00"
         },
         "validation_closed": 0
       },
@@ -430,8 +430,8 @@
         "validation_closed": 0
       }
     },
-    "turn": 4,
-    "minute": "2026-12-12 14:18:00+00:00",
+    "turn": 5,
+    "minute": "2026-12-12 14:19:00+00:00",
     "finalists": [
       "trend",
       "reversion",
