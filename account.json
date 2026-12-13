@@ -161,14 +161,23 @@
       "relative_strength": {
         "account": {
           "balance": 201.37700880081005,
-          "equity": 201.37700880081005,
+          "equity": 201.3163419901374,
           "peak": 201.4057237745717,
-          "day_start": 197.670888486224,
-          "day": "2026-12-12",
+          "day_start": 201.37700880081005,
+          "day": "2026-12-13",
           "halted": false,
           "day_halt": false,
-          "positions": {},
-          "cursor": "2026-12-12 23:45:00+00:00"
+          "positions": {
+            "BTC/USD": {
+              "entry": 47616.980809999994,
+              "qty": 0.00413,
+              "stop": 47313.11855671891,
+              "target": 48578.864086357346,
+              "capital": 196.65813074529999,
+              "opened": "2026-12-13 00:00:00+00:00"
+            }
+          },
+          "cursor": "2026-12-13 00:00:00+00:00"
         },
         "closed": 13,
         "start": "2026-11-14 14:45:00+00:00",
@@ -176,18 +185,27 @@
           "BTC/USD": 65860.0,
           "ETH/USD": 1852.51
         },
-        "benchmark_equity": 150.7139529265794,
+        "benchmark_equity": 150.83333315606535,
         "qualified": "2026-12-07 06:30:00+00:00",
         "validation": {
           "balance": 200,
-          "equity": 200,
+          "equity": 199.93977386833953,
           "peak": 200,
           "day_start": 200,
-          "day": "2026-12-12",
+          "day": "2026-12-13",
           "halted": false,
           "day_halt": false,
-          "positions": {},
-          "cursor": "2026-12-12 23:45:00+00:00"
+          "positions": {
+            "BTC/USD": {
+              "entry": 47616.980809999994,
+              "qty": 0.0041,
+              "stop": 47313.11855671891,
+              "target": 48578.864086357346,
+              "capital": 195.229621321,
+              "opened": "2026-12-13 00:00:00+00:00"
+            }
+          },
+          "cursor": "2026-12-13 00:00:00+00:00"
         },
         "validation_closed": 0
       },
@@ -349,8 +367,8 @@
         "validation_closed": 1
       }
     },
-    "turn": 4,
-    "minute": "2026-12-13 00:18:00+00:00",
+    "turn": 5,
+    "minute": "2026-12-13 00:19:00+00:00",
     "finalists": [
       "trend",
       "reversion",
