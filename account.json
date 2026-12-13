@@ -7,7 +7,7 @@
   "halted": false,
   "day_halt": false,
   "positions": {},
-  "cursor": "2026-12-13 09:00:00+00:00",
+  "cursor": "2026-12-13 09:15:00+00:00",
   "settings": {
     "mode": "paper",
     "strategy": "trend",
@@ -142,7 +142,7 @@
           "halted": false,
           "day_halt": false,
           "positions": {},
-          "cursor": "2026-12-13 09:00:00+00:00"
+          "cursor": "2026-12-13 09:15:00+00:00"
         },
         "closed": 52,
         "qualified": "2026-11-15 14:45:00+00:00",
@@ -155,7 +155,7 @@
           "halted": false,
           "day_halt": false,
           "positions": {},
-          "cursor": "2026-12-13 09:00:00+00:00"
+          "cursor": "2026-12-13 09:15:00+00:00"
         },
         "validation_closed": 3
       },
@@ -359,8 +359,8 @@
         "validation_closed": 1
       }
     },
-    "turn": 3,
-    "minute": "2026-12-13 09:29:00+00:00",
+    "turn": 4,
+    "minute": "2026-12-13 09:30:00+00:00",
     "finalists": [
       "trend",
       "reversion",
