@@ -305,28 +305,46 @@
       "grok_stochastic": {
         "account": {
           "balance": 197.46953762296204,
-          "equity": 197.46953762296204,
+          "equity": 197.68891595634528,
           "peak": 200.82047112364907,
           "day_start": 197.46953762296204,
           "day": "2026-12-13",
           "halted": false,
           "day_halt": false,
-          "positions": {},
-          "cursor": "2026-12-13 09:00:00+00:00"
+          "positions": {
+            "ETH/USD": {
+              "entry": 1485.2354369999998,
+              "qty": 0.1328,
+              "stop": 1477.2576048493488,
+              "target": 1511.4888850720101,
+              "capital": 197.2392660336,
+              "opened": "2026-12-13 09:15:00+00:00"
+            }
+          },
+          "cursor": "2026-12-13 09:15:00+00:00"
         },
         "closed": 23,
         "start": "2026-11-14 14:45:00+00:00",
         "qualified": "2026-11-22 17:00:00+00:00",
         "validation": {
           "balance": 200,
-          "equity": 200,
-          "peak": 200,
+          "equity": 200.2221866403618,
+          "peak": 200.2221866403618,
           "day_start": 200,
           "day": "2026-12-13",
           "halted": false,
           "day_halt": false,
-          "positions": {},
-          "cursor": "2026-12-13 09:00:00+00:00"
+          "positions": {
+            "ETH/USD": {
+              "entry": 1485.2354369999998,
+              "qty": 0.1345,
+              "stop": 1477.2576048493488,
+              "target": 1511.4888850720101,
+              "capital": 199.7641662765,
+              "opened": "2026-12-13 09:15:00+00:00"
+            }
+          },
+          "cursor": "2026-12-13 09:15:00+00:00"
         },
         "validation_closed": 0
       },
@@ -359,8 +377,8 @@
         "validation_closed": 1
       }
     },
-    "turn": 10,
-    "minute": "2026-12-13 09:36:00+00:00",
+    "turn": 11,
+    "minute": "2026-12-13 09:37:00+00:00",
     "finalists": [
       "trend",
       "reversion",
