@@ -7,7 +7,7 @@
   "halted": false,
   "day_halt": false,
   "positions": {},
-  "cursor": "2026-12-14 14:15:00+00:00",
+  "cursor": "2026-12-14 14:30:00+00:00",
   "settings": {
     "mode": "paper",
     "strategy": "trend",
@@ -229,14 +229,14 @@
           "halted": false,
           "day_halt": false,
           "positions": {},
-          "cursor": "2026-12-14 14:15:00+00:00"
+          "cursor": "2026-12-14 14:30:00+00:00"
         },
         "closed": 47,
         "start": "2026-11-14 14:45:00+00:00",
         "qualified": "2026-11-17 00:30:00+00:00",
         "validation": {
           "balance": 198.96101159037124,
-          "equity": 199.04854834682894,
+          "equity": 198.74747834682893,
           "peak": 200,
           "day_start": 200,
           "day": "2026-12-14",
@@ -253,7 +253,7 @@
               "reclaimed_low": 46663.5
             }
           },
-          "cursor": "2026-12-14 14:15:00+00:00"
+          "cursor": "2026-12-14 14:30:00+00:00"
         },
         "validation_closed": 2
       },
@@ -372,8 +372,8 @@
         "validation_closed": 0
       }
     },
-    "turn": 6,
-    "minute": "2026-12-14 14:44:00+00:00",
+    "turn": 7,
+    "minute": "2026-12-14 14:45:00+00:00",
     "finalists": [
       "trend",
       "reversion",
