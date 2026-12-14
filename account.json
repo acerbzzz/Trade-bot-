@@ -326,7 +326,7 @@
           "halted": false,
           "day_halt": false,
           "positions": {},
-          "cursor": "2026-12-14 09:30:00+00:00"
+          "cursor": "2026-12-14 09:45:00+00:00"
         },
         "closed": 24,
         "start": "2026-11-14 14:45:00+00:00",
@@ -340,9 +340,10 @@
           "halted": false,
           "day_halt": false,
           "positions": {},
-          "cursor": "2026-12-14 09:30:00+00:00"
+          "cursor": "2026-12-14 09:45:00+00:00"
         },
-        "validation_closed": 0
+        "validation_closed": 0,
+        "validation_pnl": 0
       },
       "grok_confluence": {
         "account": {
@@ -373,8 +374,8 @@
         "validation_closed": 2
       }
     },
-    "turn": 10,
-    "minute": "2026-12-14 10:00:00+00:00",
+    "turn": 11,
+    "minute": "2026-12-14 10:01:00+00:00",
     "finalists": [
       "trend",
       "reversion",
