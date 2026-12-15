@@ -7,7 +7,7 @@
   "halted": false,
   "day_halt": false,
   "positions": {},
-  "cursor": "2026-12-15 14:45:00+00:00",
+  "cursor": "2026-12-15 15:00:00+00:00",
   "settings": {
     "mode": "paper",
     "strategy": "trend",
@@ -65,48 +65,30 @@
     "cards": {
       "trend": {
         "account": {
-          "balance": 184.48425226295498,
-          "equity": 183.7299187004193,
+          "balance": 183.10379438328815,
+          "equity": 183.10379438328815,
           "peak": 201.050068030383,
           "day_start": 184.48425226295498,
           "day": "2026-12-15",
           "halted": false,
           "day_halt": false,
-          "positions": {
-            "BTC/USD": {
-              "entry": 45313.69003,
-              "qty": 0.00238,
-              "stop": 44792.14955665014,
-              "target": 46809.812579273996,
-              "capital": 107.84658227140001,
-              "opened": "2026-12-15 10:45:00+00:00"
-            }
-          },
-          "cursor": "2026-12-15 14:45:00+00:00"
+          "positions": {},
+          "cursor": "2026-12-15 15:00:00+00:00"
         },
-        "closed": 32,
+        "closed": 33,
         "qualified": "2026-11-22 12:15:00+00:00",
         "validation": {
-          "balance": 200,
-          "equity": 199.1822770624613,
+          "balance": 198.50353725649563,
+          "equity": 198.50353725649563,
           "peak": 201.2743990624613,
           "day_start": 200,
           "day": "2026-12-15",
           "halted": false,
           "day_halt": false,
-          "positions": {
-            "BTC/USD": {
-              "entry": 45313.69003,
-              "qty": 0.0025800000000000003,
-              "stop": 44792.14955665014,
-              "target": 46809.812579273996,
-              "capital": 116.90932027740001,
-              "opened": "2026-12-15 10:45:00+00:00"
-            }
-          },
-          "cursor": "2026-12-15 14:45:00+00:00"
+          "positions": {},
+          "cursor": "2026-12-15 15:00:00+00:00"
         },
-        "validation_closed": 0
+        "validation_closed": 1
       },
       "reversion": {
         "account": {
@@ -407,8 +389,8 @@
         "validation_closed": 0
       }
     },
-    "turn": 0,
-    "minute": "2026-12-15 15:14:00+00:00",
+    "turn": 1,
+    "minute": "2026-12-15 15:15:00+00:00",
     "finalists": [
       "trend",
       "reversion",
