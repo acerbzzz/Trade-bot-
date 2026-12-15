@@ -371,53 +371,35 @@
       },
       "grok_confluence": {
         "account": {
-          "balance": 197.46863803567524,
-          "equity": 196.522219892279,
+          "balance": 196.4626081500498,
+          "equity": 196.4626081500498,
           "peak": 205.561369035196,
           "day_start": 197.46863803567524,
           "day": "2026-12-15",
           "halted": false,
           "day_halt": false,
-          "positions": {
-            "ETH/USD": {
-              "entry": 1410.673075,
-              "qty": 0.0679,
-              "stop": 1390.7033101352338,
-              "target": 1466.580340319854,
-              "capital": 95.7847017925,
-              "opened": "2026-12-15 18:15:00+00:00"
-            }
-          },
-          "cursor": "2026-12-15 21:45:00+00:00"
+          "positions": {},
+          "cursor": "2026-12-15 22:00:00+00:00"
         },
-        "closed": 32,
+        "closed": 33,
         "start": "2026-11-14 14:45:00+00:00",
         "qualified": "2026-11-21 13:30:00+00:00",
         "validation": {
-          "balance": 200,
-          "equity": 199.04103728622002,
+          "balance": 198.9806354030776,
+          "equity": 198.9806354030776,
           "peak": 200.14596528622002,
           "day_start": 200,
           "day": "2026-12-15",
           "halted": false,
           "day_halt": false,
-          "positions": {
-            "ETH/USD": {
-              "entry": 1410.673075,
-              "qty": 0.0688,
-              "stop": 1390.7033101352338,
-              "target": 1466.580340319854,
-              "capital": 97.05430756,
-              "opened": "2026-12-15 18:15:00+00:00"
-            }
-          },
-          "cursor": "2026-12-15 21:45:00+00:00"
+          "positions": {},
+          "cursor": "2026-12-15 22:00:00+00:00"
         },
-        "validation_closed": 0
+        "validation_closed": 1
       }
     },
-    "turn": 11,
-    "minute": "2026-12-15 22:25:00+00:00",
+    "turn": 0,
+    "minute": "2026-12-15 22:26:00+00:00",
     "finalists": [
       "trend",
       "reversion",
