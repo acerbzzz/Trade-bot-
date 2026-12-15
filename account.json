@@ -343,49 +343,31 @@
       },
       "grok_stochastic": {
         "account": {
-          "balance": 195.4718573348333,
-          "equity": 195.31209277658397,
+          "balance": 195.1910644933901,
+          "equity": 195.1910644933901,
           "peak": 200.82047112364907,
           "day_start": 196.94837408488607,
           "day": "2026-12-15",
           "halted": false,
           "day_halt": false,
-          "positions": {
-            "ETH/USD": {
-              "entry": 1399.709787,
-              "qty": 0.0878,
-              "stop": 1384.8228114686815,
-              "target": 1442.8672779088834,
-              "capital": 122.8945192986,
-              "opened": "2026-12-15 22:15:00+00:00"
-            }
-          },
-          "cursor": "2026-12-15 22:30:00+00:00"
+          "positions": {},
+          "cursor": "2026-12-15 22:45:00+00:00"
         },
-        "closed": 25,
+        "closed": 26,
         "start": "2026-11-14 14:45:00+00:00",
         "qualified": "2026-11-22 17:00:00+00:00",
         "validation": {
-          "balance": 198.50157147169298,
-          "equity": 198.33944137898212,
+          "balance": 198.2166211052626,
+          "equity": 198.2166211052626,
           "peak": 200,
           "day_start": 200,
           "day": "2026-12-15",
           "halted": false,
           "day_halt": false,
-          "positions": {
-            "ETH/USD": {
-              "entry": 1399.709787,
-              "qty": 0.0891,
-              "stop": 1384.8228114686815,
-              "target": 1442.8672779088834,
-              "capital": 124.7141420217,
-              "opened": "2026-12-15 22:15:00+00:00"
-            }
-          },
-          "cursor": "2026-12-15 22:30:00+00:00"
+          "positions": {},
+          "cursor": "2026-12-15 22:45:00+00:00"
         },
-        "validation_closed": 1
+        "validation_closed": 2
       },
       "grok_confluence": {
         "account": {
@@ -416,8 +398,8 @@
         "validation_closed": 1
       }
     },
-    "turn": 10,
-    "minute": "2026-12-15 23:00:00+00:00",
+    "turn": 11,
+    "minute": "2026-12-15 23:01:00+00:00",
     "finalists": [
       "trend",
       "reversion",
