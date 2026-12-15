@@ -41,6 +41,6 @@ Started with $200 simulated USD. Entries and exits are modeled from candles. No 
 [Refresh history](https://github.com/acerbzzz/Trade-bot-/actions/workflows/forward-paper.yml)
 
 Last successful market check: **2026-12-15 22:00 UTC** · Target interval: 1 minute.
-Worker started: **2026-12-15 20:30 UTC** · [Worker run](https://github.com/acerbzzz/Trade-bot-/actions/runs/49640247943) · [Restored checkpoint](https://github.com/acerbzzz/Trade-bot-/commit/c9f16654d55cb27a81f04e1d5450439e17ad33f2)
+Worker started: **2026-12-15 22:00 UTC** · [Worker run](https://github.com/acerbzzz/Trade-bot-/actions/runs/49658064134) · [Restored checkpoint](https://github.com/acerbzzz/Trade-bot-/commit/0f63b492fb538aac7c29c36c4fde0b76bcdfa7b2)
 
 [Open phone dashboard](https://ryans-paper-desk.enchantingchili2.chatgpt.site)
