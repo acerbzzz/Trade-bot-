@@ -32,7 +32,7 @@ One independent paper trial per worker minute. Net P&L includes modeled costs.
 | grok_stochastic | 25 | $-4.53 | Yes | $+0.00 |
 | grok_confluence | 32 | $-2.53 | Yes | $+0.00 |
 
-Relative strength trial equity: $203.64. 50/50 BTC–ETH buy-and-hold liquidation value: $143.33.
+Relative strength trial equity: $203.64. 50/50 BTC–ETH buy-and-hold liquidation value: $143.11.
 
 Validation leader: None profitable
 
@@ -40,7 +40,7 @@ Started with $200 simulated USD. Entries and exits are modeled from candles. No 
 
 [Refresh history](https://github.com/acerbzzz/Trade-bot-/actions/workflows/forward-paper.yml)
 
-Last successful market check: **2026-12-15 18:06 UTC** · Target interval: 1 minute.
+Last successful market check: **2026-12-15 18:07 UTC** · Target interval: 1 minute.
 Worker started: **2026-12-15 17:30 UTC** · [Worker run](https://github.com/acerbzzz/Trade-bot-/actions/runs/49596173488) · [Restored checkpoint](https://github.com/acerbzzz/Trade-bot-/commit/d207bc4509d1d5cd5811e998fd17a00eac4072ea)
 
 [Open phone dashboard](https://ryans-paper-desk.enchantingchili2.chatgpt.site)
