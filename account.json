@@ -252,7 +252,7 @@
           "halted": false,
           "day_halt": false,
           "positions": {},
-          "cursor": "2026-12-16 09:30:00+00:00"
+          "cursor": "2026-12-16 09:45:00+00:00"
         },
         "closed": 47,
         "start": "2026-11-14 14:45:00+00:00",
@@ -266,9 +266,10 @@
           "halted": false,
           "day_halt": false,
           "positions": {},
-          "cursor": "2026-12-16 09:30:00+00:00"
+          "cursor": "2026-12-16 09:45:00+00:00"
         },
-        "validation_closed": 0
+        "validation_closed": 0,
+        "validation_pnl": 0
       },
       "grok_pullback": {
         "account": {
@@ -388,8 +389,8 @@
         "validation_pnl": -1.0193645969224008
       }
     },
-    "turn": 6,
-    "minute": "2026-12-16 10:08:00+00:00",
+    "turn": 7,
+    "minute": "2026-12-16 10:09:00+00:00",
     "finalists": [
       "trend",
       "reversion",
