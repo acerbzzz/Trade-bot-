@@ -127,31 +127,22 @@
           "halted": false,
           "day_halt": false,
           "positions": {},
-          "cursor": "2026-12-17 14:15:00+00:00"
+          "cursor": "2026-12-17 14:30:00+00:00"
         },
         "closed": 44,
         "qualified": "2026-12-13 05:00:00+00:00",
         "validation": {
-          "balance": 200,
-          "equity": 199.21877619282083,
+          "balance": 199.10772143565362,
+          "equity": 199.10772143565362,
           "peak": 200.90815619282083,
           "day_start": 200,
           "day": "2026-12-17",
           "halted": false,
           "day_halt": false,
-          "positions": {
-            "BTC/USD": {
-              "entry": 45435.22648,
-              "qty": 0.0030800000000000003,
-              "stop": 45006.986175377635,
-              "target": 46698.68532528949,
-              "capital": 139.9404975584,
-              "opened": "2026-12-17 10:45:00+00:00"
-            }
-          },
-          "cursor": "2026-12-17 14:15:00+00:00"
+          "positions": {},
+          "cursor": "2026-12-17 14:30:00+00:00"
         },
-        "validation_closed": 0
+        "validation_closed": 1
       },
       "momentum": {
         "account": {
@@ -371,8 +362,8 @@
         "validation_closed": 1
       }
     },
-    "turn": 2,
-    "minute": "2026-12-17 14:52:00+00:00",
+    "turn": 3,
+    "minute": "2026-12-17 14:53:00+00:00",
     "finalists": [
       "trend",
       "reversion",
