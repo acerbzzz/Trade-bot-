@@ -7,7 +7,7 @@
   "halted": false,
   "day_halt": false,
   "positions": {},
-  "cursor": "2026-12-17 00:15:00+00:00",
+  "cursor": "2026-12-17 00:30:00+00:00",
   "settings": {
     "mode": "paper",
     "strategy": "trend",
@@ -58,9 +58,11 @@
   "closed": 67,
   "strategy_signals": {
     "BTC/USD": [
-      "momentum"
+      "breakout"
     ],
-    "ETH/USD": []
+    "ETH/USD": [
+      "breakout"
+    ]
   },
   "strategy_trials": {
     "start": "2026-11-14 14:45:00+00:00",
@@ -283,33 +285,23 @@
           "halted": false,
           "day_halt": false,
           "positions": {},
-          "cursor": "2026-12-17 00:15:00+00:00"
+          "cursor": "2026-12-17 00:30:00+00:00"
         },
         "closed": 47,
         "start": "2026-11-14 14:45:00+00:00",
         "qualified": "2026-11-17 00:30:00+00:00",
         "validation": {
-          "balance": 202.57126672182625,
-          "equity": 206.1507059609007,
-          "peak": 206.1507059609007,
+          "balance": 206.30089440142254,
+          "equity": 206.30089440142254,
+          "peak": 206.30089440142254,
           "day_start": 205.8097369609007,
           "day": "2026-12-17",
           "halted": false,
           "day_halt": false,
-          "positions": {
-            "ETH/USD": {
-              "entry": 1308.102313,
-              "qty": 0.06470000000000001,
-              "stop": 1286.7275768280142,
-              "target": 1367.0848475322955,
-              "capital": 84.63421965110001,
-              "opened": "2026-12-16 16:30:00+00:00",
-              "reclaimed_low": 1307.53
-            }
-          },
-          "cursor": "2026-12-17 00:15:00+00:00"
+          "positions": {},
+          "cursor": "2026-12-17 00:30:00+00:00"
         },
-        "validation_closed": 4
+        "validation_closed": 5
       },
       "grok_pullback": {
         "account": {
@@ -444,8 +436,8 @@
         "validation_closed": 0
       }
     },
-    "turn": 6,
-    "minute": "2026-12-17 00:44:00+00:00",
+    "turn": 7,
+    "minute": "2026-12-17 00:45:00+00:00",
     "finalists": [
       "trend",
       "reversion",
