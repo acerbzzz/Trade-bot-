@@ -7,7 +7,7 @@
   "halted": false,
   "day_halt": false,
   "positions": {},
-  "cursor": "2026-12-18 19:30:00+00:00",
+  "cursor": "2026-12-18 21:45:00+00:00",
   "settings": {
     "mode": "paper",
     "strategy": "trend",
@@ -57,8 +57,12 @@
   },
   "closed": 67,
   "strategy_signals": {
-    "BTC/USD": [],
-    "ETH/USD": []
+    "BTC/USD": [
+      "breakout"
+    ],
+    "ETH/USD": [
+      "breakout"
+    ]
   },
   "strategy_trials": {
     "start": "2026-11-14 14:45:00+00:00",
@@ -250,7 +254,7 @@
           "halted": false,
           "day_halt": false,
           "positions": {},
-          "cursor": "2026-12-18 19:15:00+00:00"
+          "cursor": "2026-12-18 21:45:00+00:00"
         },
         "closed": 57,
         "start": "2026-11-14 14:45:00+00:00"
@@ -398,8 +402,8 @@
         "validation_closed": 1
       }
     },
-    "turn": 5,
-    "minute": "2026-12-18 19:55:00+00:00",
+    "turn": 6,
+    "minute": "2026-12-18 22:11:00+00:00",
     "finalists": [
       "trend",
       "reversion",
