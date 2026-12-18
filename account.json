@@ -318,12 +318,12 @@
           "balance": 198.59472727829578,
           "equity": 198.59472727829578,
           "peak": 207.33216672122302,
-          "day_start": 196.06690861008298,
-          "day": "2026-12-17",
+          "day_start": 198.59472727829578,
+          "day": "2026-12-18",
           "halted": false,
           "day_halt": false,
           "positions": {},
-          "cursor": "2026-12-17 23:45:00+00:00"
+          "cursor": "2026-12-18 00:00:00+00:00"
         },
         "closed": 41,
         "start": "2026-11-14 14:45:00+00:00",
@@ -333,11 +333,11 @@
           "equity": 200,
           "peak": 200,
           "day_start": 200,
-          "day": "2026-12-17",
+          "day": "2026-12-18",
           "halted": false,
           "day_halt": false,
           "positions": {},
-          "cursor": "2026-12-17 23:45:00+00:00"
+          "cursor": "2026-12-18 00:00:00+00:00"
         },
         "validation_closed": 0
       },
@@ -398,8 +398,8 @@
         "validation_closed": 2
       }
     },
-    "turn": 9,
-    "minute": "2026-12-18 00:23:00+00:00",
+    "turn": 10,
+    "minute": "2026-12-18 00:24:00+00:00",
     "finalists": [
       "trend",
       "reversion",
