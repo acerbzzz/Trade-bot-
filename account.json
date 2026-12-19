@@ -7,7 +7,7 @@
   "halted": false,
   "day_halt": false,
   "positions": {},
-  "cursor": "2026-12-19 15:00:00+00:00",
+  "cursor": "2026-12-19 15:15:00+00:00",
   "settings": {
     "mode": "paper",
     "strategy": "trend",
@@ -57,7 +57,9 @@
   },
   "closed": 67,
   "strategy_signals": {
-    "BTC/USD": [],
+    "BTC/USD": [
+      "momentum"
+    ],
     "ETH/USD": []
   },
   "strategy_trials": {
@@ -354,7 +356,7 @@
       "grok_confluence": {
         "account": {
           "balance": 195.08995579664202,
-          "equity": 194.6889129264883,
+          "equity": 195.0292209264883,
           "peak": 205.561369035196,
           "day_start": 193.9023025133164,
           "day": "2026-12-19",
@@ -370,14 +372,14 @@
               "opened": "2026-12-19 14:45:00+00:00"
             }
           },
-          "cursor": "2026-12-19 15:00:00+00:00"
+          "cursor": "2026-12-19 15:15:00+00:00"
         },
         "closed": 39,
         "start": "2026-11-14 14:45:00+00:00",
         "qualified": "2026-11-21 13:30:00+00:00",
         "validation": {
           "balance": 200,
-          "equity": 199.5882236223726,
+          "equity": 199.9376396223726,
           "peak": 200,
           "day_start": 200,
           "day": "2026-12-19",
@@ -393,13 +395,13 @@
               "opened": "2026-12-19 14:45:00+00:00"
             }
           },
-          "cursor": "2026-12-19 15:00:00+00:00"
+          "cursor": "2026-12-19 15:15:00+00:00"
         },
         "validation_closed": 0
       }
     },
-    "turn": 11,
-    "minute": "2026-12-19 15:29:00+00:00",
+    "turn": 0,
+    "minute": "2026-12-19 15:30:00+00:00",
     "finalists": [
       "trend",
       "reversion",
