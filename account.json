@@ -66,7 +66,7 @@
       "trend": {
         "account": {
           "balance": 183.84585317166463,
-          "equity": 183.66917796070814,
+          "equity": 183.92368296070816,
           "peak": 201.050068030383,
           "day_start": 185.35697899159098,
           "day": "2026-12-22",
@@ -82,10 +82,22 @@
               "opened": "2026-12-22 09:00:00+00:00"
             }
           },
-          "cursor": "2026-12-22 10:15:00+00:00"
+          "cursor": "2026-12-22 10:30:00+00:00"
         },
         "closed": 42,
-        "qualified": "2026-11-22 12:15:00+00:00"
+        "qualified": "2026-11-22 12:15:00+00:00",
+        "validation": {
+          "balance": 200,
+          "equity": 200,
+          "peak": 200,
+          "day_start": 200,
+          "day": "2026-12-22",
+          "halted": false,
+          "day_halt": false,
+          "positions": {},
+          "cursor": "2026-12-22 10:30:00+00:00"
+        },
+        "validation_closed": 0
       },
       "reversion": {
         "account": {
@@ -374,8 +386,8 @@
         "validation_closed": 0
       }
     },
-    "turn": 0,
-    "minute": "2026-12-22 10:54:00+00:00",
+    "turn": 1,
+    "minute": "2026-12-22 10:55:00+00:00",
     "finalists": [
       "trend",
       "reversion",
