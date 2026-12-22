@@ -85,29 +85,7 @@
           "cursor": "2026-12-22 10:15:00+00:00"
         },
         "closed": 42,
-        "qualified": "2026-11-22 12:15:00+00:00",
-        "validation": {
-          "balance": 198.50032931651128,
-          "equity": 198.3093961060741,
-          "peak": 202.657907021704,
-          "day_start": 200.133267021704,
-          "day": "2026-12-22",
-          "halted": false,
-          "day_halt": false,
-          "positions": {
-            "BTC/USD": {
-              "entry": 45494.244179999994,
-              "qty": 0.0030800000000000003,
-              "stop": 45069.96397309587,
-              "target": 46748.0566796248,
-              "capital": 140.1222720744,
-              "opened": "2026-12-22 09:00:00+00:00"
-            }
-          },
-          "cursor": "2026-12-22 10:15:00+00:00"
-        },
-        "validation_closed": 1,
-        "validation_pnl": -1.6906038939258963
+        "qualified": "2026-11-22 12:15:00+00:00"
       },
       "reversion": {
         "account": {
@@ -122,20 +100,7 @@
           "cursor": "2026-12-22 10:15:00+00:00"
         },
         "closed": 79,
-        "qualified": "2026-11-17 11:45:00+00:00",
-        "validation": {
-          "balance": 202.29768790296455,
-          "equity": 202.29768790296455,
-          "peak": 202.40741751107976,
-          "day_start": 201.33047098845574,
-          "day": "2026-12-22",
-          "halted": false,
-          "day_halt": false,
-          "positions": {},
-          "cursor": "2026-12-22 10:15:00+00:00"
-        },
-        "validation_closed": 2,
-        "validation_pnl": 2.2976879029645545
+        "qualified": "2026-11-17 11:45:00+00:00"
       },
       "breakout": {
         "account": {
@@ -150,20 +115,7 @@
           "cursor": "2026-12-22 10:15:00+00:00"
         },
         "closed": 53,
-        "qualified": "2026-12-13 05:00:00+00:00",
-        "validation": {
-          "balance": 200.5961566921115,
-          "equity": 200.5961566921115,
-          "peak": 202.3252026300465,
-          "day_start": 199.8565526300465,
-          "day": "2026-12-22",
-          "halted": false,
-          "day_halt": false,
-          "positions": {},
-          "cursor": "2026-12-22 10:15:00+00:00"
-        },
-        "validation_closed": 1,
-        "validation_pnl": 0.5961566921114922
+        "qualified": "2026-12-13 05:00:00+00:00"
       },
       "momentum": {
         "account": {
@@ -187,29 +139,7 @@
           "cursor": "2026-12-22 10:15:00+00:00"
         },
         "closed": 70,
-        "qualified": "2026-11-15 14:45:00+00:00",
-        "validation": {
-          "balance": 199.3899172138639,
-          "equity": 199.2917910383926,
-          "peak": 203.05332531713782,
-          "day_start": 200,
-          "day": "2026-12-22",
-          "halted": false,
-          "day_halt": false,
-          "positions": {
-            "BTC/USD": {
-              "entry": 45464.33521,
-              "qty": 0.0030600000000000002,
-              "stop": 45034.84883333402,
-              "target": 46731.032063912746,
-              "capital": 139.1208657426,
-              "opened": "2026-12-22 08:45:00+00:00"
-            }
-          },
-          "cursor": "2026-12-22 10:15:00+00:00"
-        },
-        "validation_closed": 1,
-        "validation_pnl": -0.7082089616073972
+        "qualified": "2026-11-15 14:45:00+00:00"
       },
       "relative_strength": {
         "account": {
@@ -230,20 +160,7 @@
           "ETH/USD": 1852.51
         },
         "benchmark_equity": 148.27125807641704,
-        "qualified": "2026-12-07 06:30:00+00:00",
-        "validation": {
-          "balance": 200,
-          "equity": 200,
-          "peak": 200,
-          "day_start": 200,
-          "day": "2026-12-22",
-          "halted": false,
-          "day_halt": false,
-          "positions": {},
-          "cursor": "2026-12-22 10:15:00+00:00"
-        },
-        "validation_closed": 0,
-        "validation_pnl": 0
+        "qualified": "2026-12-07 06:30:00+00:00"
       },
       "vwap_pullback": {
         "account": {
@@ -274,30 +191,7 @@
         },
         "closed": 47,
         "start": "2026-11-14 14:45:00+00:00",
-        "qualified": "2026-11-17 00:30:00+00:00",
-        "validation": {
-          "balance": 196.89023003762657,
-          "equity": 198.68751158430257,
-          "peak": 200.17679479688007,
-          "day_start": 197.88399317227632,
-          "day": "2026-12-22",
-          "halted": false,
-          "day_halt": false,
-          "positions": {
-            "ETH/USD": {
-              "entry": 1448.514424,
-              "qty": 0.077,
-              "stop": 1431.2156795058718,
-              "target": 1497.9070336472755,
-              "capital": 111.535610648,
-              "opened": "2026-12-22 07:15:00+00:00",
-              "reclaimed_low": 1447.92
-            }
-          },
-          "cursor": "2026-12-22 10:15:00+00:00"
-        },
-        "validation_closed": 3,
-        "validation_pnl": -1.3124884156974304
+        "qualified": "2026-11-17 00:30:00+00:00"
       },
       "grok_pullback": {
         "account": {
@@ -352,29 +246,7 @@
         },
         "closed": 45,
         "start": "2026-11-14 14:45:00+00:00",
-        "qualified": "2026-11-15 18:15:00+00:00",
-        "validation": {
-          "balance": 198.50027874017013,
-          "equity": 198.40279391225093,
-          "peak": 202.3252026300465,
-          "day_start": 199.8565526300465,
-          "day": "2026-12-22",
-          "halted": false,
-          "day_halt": false,
-          "positions": {
-            "BTC/USD": {
-              "entry": 45464.33521,
-              "qty": 0.00304,
-              "stop": 45034.84883333402,
-              "target": 46731.032063912746,
-              "capital": 138.2115790384,
-              "opened": "2026-12-22 08:45:00+00:00"
-            }
-          },
-          "cursor": "2026-12-22 10:15:00+00:00"
-        },
-        "validation_closed": 1,
-        "validation_pnl": -1.597206087749072
+        "qualified": "2026-11-15 18:15:00+00:00"
       },
       "grok_stochastic": {
         "account": {
@@ -390,20 +262,7 @@
         },
         "closed": 35,
         "start": "2026-11-14 14:45:00+00:00",
-        "qualified": "2026-11-22 17:00:00+00:00",
-        "validation": {
-          "balance": 200,
-          "equity": 200,
-          "peak": 200,
-          "day_start": 200,
-          "day": "2026-12-22",
-          "halted": false,
-          "day_halt": false,
-          "positions": {},
-          "cursor": "2026-12-22 10:15:00+00:00"
-        },
-        "validation_closed": 0,
-        "validation_pnl": 0
+        "qualified": "2026-11-22 17:00:00+00:00"
       },
       "grok_confluence": {
         "account": {
@@ -428,33 +287,11 @@
         },
         "closed": 44,
         "start": "2026-11-14 14:45:00+00:00",
-        "qualified": "2026-11-21 13:30:00+00:00",
-        "validation": {
-          "balance": 197.68131892279663,
-          "equity": 197.5841547686535,
-          "peak": 201.0494668965839,
-          "day_start": 199.8565526300465,
-          "day": "2026-12-22",
-          "halted": false,
-          "day_halt": false,
-          "positions": {
-            "BTC/USD": {
-              "entry": 45464.33521,
-              "qty": 0.00303,
-              "stop": 45034.84883333402,
-              "target": 46731.032063912746,
-              "capital": 137.7569356863,
-              "opened": "2026-12-22 08:45:00+00:00"
-            }
-          },
-          "cursor": "2026-12-22 10:15:00+00:00"
-        },
-        "validation_closed": 2,
-        "validation_pnl": -2.415845231346509
+        "qualified": "2026-11-21 13:30:00+00:00"
       }
     },
-    "turn": 11,
-    "minute": "2026-12-22 10:41:00+00:00",
+    "turn": 0,
+    "minute": "2026-12-22 10:42:00+00:00",
     "finalists": [
       "trend",
       "reversion",
@@ -466,17 +303,17 @@
       "grok_stochastic",
       "grok_confluence"
     ],
-    "validation_start": "2026-12-21 10:15:00+00:00",
+    "validation_start": "2026-12-22 10:15:00+00:00",
     "last_result": {
-      "trend": -4.458581953464801,
-      "reversion": 0.5613440788441437,
-      "breakout": -1.4964888705208637,
-      "momentum": -0.16120856524386795,
+      "trend": -1.6906038939258963,
+      "reversion": 2.2976879029645545,
+      "breakout": 0.5961566921114922,
+      "momentum": -0.7082089616073972,
       "relative_strength": 0,
-      "failed_breakdown": -4.712657964044297,
-      "grok_supertrend": -1.4964888705208637,
+      "failed_breakdown": -1.3124884156974304,
+      "grok_supertrend": -1.597206087749072,
       "grok_stochastic": 0,
-      "grok_confluence": -1.4964888705208637
+      "grok_confluence": -2.415845231346509
     }
   }
 }
