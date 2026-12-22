@@ -132,7 +132,7 @@
       "momentum": {
         "account": {
           "balance": 181.16316120855984,
-          "equity": 181.1493722361897,
+          "equity": 181.1877712361897,
           "peak": 201.05397359135006,
           "day_start": 181.31031685546705,
           "day": "2026-12-22",
@@ -148,10 +148,22 @@
               "opened": "2026-12-22 08:45:00+00:00"
             }
           },
-          "cursor": "2026-12-22 10:15:00+00:00"
+          "cursor": "2026-12-22 10:30:00+00:00"
         },
         "closed": 70,
-        "qualified": "2026-11-15 14:45:00+00:00"
+        "qualified": "2026-11-15 14:45:00+00:00",
+        "validation": {
+          "balance": 200,
+          "equity": 200,
+          "peak": 200,
+          "day_start": 200,
+          "day": "2026-12-22",
+          "halted": false,
+          "day_halt": false,
+          "positions": {},
+          "cursor": "2026-12-22 10:30:00+00:00"
+        },
+        "validation_closed": 0
       },
       "relative_strength": {
         "account": {
@@ -302,8 +314,8 @@
         "qualified": "2026-11-21 13:30:00+00:00"
       }
     },
-    "turn": 3,
-    "minute": "2026-12-22 10:45:00+00:00",
+    "turn": 4,
+    "minute": "2026-12-22 10:46:00+00:00",
     "finalists": [
       "trend",
       "reversion",
