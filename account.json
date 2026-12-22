@@ -270,14 +270,14 @@
           "halted": false,
           "day_halt": false,
           "positions": {},
-          "cursor": "2026-12-22 10:00:00+00:00"
+          "cursor": "2026-12-22 10:15:00+00:00"
         },
         "closed": 47,
         "start": "2026-11-14 14:45:00+00:00",
         "qualified": "2026-11-17 00:30:00+00:00",
         "validation": {
           "balance": 196.89023003762657,
-          "equity": 198.17546158430258,
+          "equity": 198.68751158430257,
           "peak": 200.17679479688007,
           "day_start": 197.88399317227632,
           "day": "2026-12-22",
@@ -294,9 +294,10 @@
               "reclaimed_low": 1447.92
             }
           },
-          "cursor": "2026-12-22 10:00:00+00:00"
+          "cursor": "2026-12-22 10:15:00+00:00"
         },
-        "validation_closed": 3
+        "validation_closed": 3,
+        "validation_pnl": -1.3124884156974304
       },
       "grok_pullback": {
         "account": {
@@ -450,8 +451,8 @@
         "validation_pnl": -2.415845231346509
       }
     },
-    "turn": 6,
-    "minute": "2026-12-22 10:36:00+00:00",
+    "turn": 7,
+    "minute": "2026-12-22 10:37:00+00:00",
     "finalists": [
       "trend",
       "reversion",
