@@ -274,7 +274,7 @@
       "grok_supertrend": {
         "account": {
           "balance": 192.71651655462867,
-          "equity": 192.62159711691788,
+          "equity": 192.8859251169179,
           "peak": 207.33216672122302,
           "day_start": 194.03224204985926,
           "day": "2026-12-22",
@@ -290,11 +290,23 @@
               "opened": "2026-12-22 08:45:00+00:00"
             }
           },
-          "cursor": "2026-12-22 10:15:00+00:00"
+          "cursor": "2026-12-22 10:30:00+00:00"
         },
         "closed": 45,
         "start": "2026-11-14 14:45:00+00:00",
-        "qualified": "2026-11-15 18:15:00+00:00"
+        "qualified": "2026-11-15 18:15:00+00:00",
+        "validation": {
+          "balance": 200,
+          "equity": 200,
+          "peak": 200,
+          "day_start": 200,
+          "day": "2026-12-22",
+          "halted": false,
+          "day_halt": false,
+          "positions": {},
+          "cursor": "2026-12-22 10:30:00+00:00"
+        },
+        "validation_closed": 0
       },
       "grok_stochastic": {
         "account": {
@@ -338,8 +350,8 @@
         "qualified": "2026-11-21 13:30:00+00:00"
       }
     },
-    "turn": 9,
-    "minute": "2026-12-22 10:51:00+00:00",
+    "turn": 10,
+    "minute": "2026-12-22 10:52:00+00:00",
     "finalists": [
       "trend",
       "reversion",
