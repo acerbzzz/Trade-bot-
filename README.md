@@ -2,7 +2,7 @@
 
 **Monitoring** · Kraken spot · 15-minute candles
 
-Latest completed candle ended **2026-12-23 10:45 UTC**.
+Latest completed candle ended **2026-12-23 11:00 UTC**.
 
 | Paper equity | Open positions | Closed trades |
 |---:|---:|---:|
@@ -10,8 +10,8 @@ Latest completed candle ended **2026-12-23 10:45 UTC**.
 
 | Market | Last close | Trend | Mean reversion | Breakout | Momentum |
 |---|---:|---|---|---|---|
-| BTC/USD | $47,218.10 | Waiting | Waiting | Waiting | Waiting |
-| ETH/USD | $1,516.11 | Waiting | Waiting | Waiting | Waiting |
+| BTC/USD | $47,154.60 | Waiting | Waiting | Waiting | Waiting |
+| ETH/USD | $1,514.89 | Waiting | Waiting | Waiting | Waiting |
 
 ## Strategy trials
 
@@ -32,7 +32,7 @@ One independent paper trial per worker minute. Net P&L includes modeled costs.
 | grok_stochastic | 35 | $-0.06 | Yes | $+0.00 |
 | grok_confluence | 46 | $-7.92 | Yes | $+3.74 |
 
-Relative strength trial equity: $202.83. 50/50 BTC–ETH buy-and-hold liquidation value: $153.29.
+Relative strength trial equity: $202.83. 50/50 BTC–ETH buy-and-hold liquidation value: $153.13.
 
 Validation leader: grok_supertrend, grok_confluence
 
@@ -40,7 +40,7 @@ Started with $200 simulated USD. Entries and exits are modeled from candles. No 
 
 [Refresh history](https://github.com/acerbzzz/Trade-bot-/actions/workflows/forward-paper.yml)
 
-Last successful market check: **2026-12-23 10:59 UTC** · Target interval: 1 minute.
+Last successful market check: **2026-12-23 11:00 UTC** · Target interval: 1 minute.
 Worker started: **2026-12-23 10:11 UTC** · [Worker run](https://github.com/acerbzzz/Trade-bot-/actions/runs/51306265429) · [Restored checkpoint](https://github.com/acerbzzz/Trade-bot-/commit/122a7723dff28f792bfd1f237ab1861113facec3)
 
 [Open phone dashboard](https://ryans-paper-desk.enchantingchili2.chatgpt.site)
