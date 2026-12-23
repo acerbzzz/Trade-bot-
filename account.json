@@ -380,53 +380,35 @@
       },
       "grok_confluence": {
         "account": {
-          "balance": 192.07500290690697,
-          "equity": 190.88687231555247,
+          "balance": 190.63560105383638,
+          "equity": 190.63560105383638,
           "peak": 205.561369035196,
           "day_start": 192.07500290690697,
           "day": "2026-12-23",
           "halted": false,
           "day_halt": false,
-          "positions": {
-            "ETH/USD": {
-              "entry": 1532.169513,
-              "qty": 0.093,
-              "stop": 1518.672868970417,
-              "target": 1572.4154036591517,
-              "capital": 142.491764709,
-              "opened": "2026-12-23 22:15:00+00:00"
-            }
-          },
-          "cursor": "2026-12-23 22:30:00+00:00"
+          "positions": {},
+          "cursor": "2026-12-23 22:45:00+00:00"
         },
-        "closed": 46,
+        "closed": 47,
         "start": "2026-11-14 14:45:00+00:00",
         "qualified": "2026-11-21 13:30:00+00:00",
         "validation": {
-          "balance": 200,
-          "equity": 198.76204457739516,
+          "balance": 198.50023613373614,
+          "equity": 198.50023613373614,
           "peak": 200,
           "day_start": 200,
           "day": "2026-12-23",
           "halted": false,
           "day_halt": false,
-          "positions": {
-            "ETH/USD": {
-              "entry": 1532.169513,
-              "qty": 0.0969,
-              "stop": 1518.672868970417,
-              "target": 1572.4154036591517,
-              "capital": 148.4672258097,
-              "opened": "2026-12-23 22:15:00+00:00"
-            }
-          },
-          "cursor": "2026-12-23 22:30:00+00:00"
+          "positions": {},
+          "cursor": "2026-12-23 22:45:00+00:00"
         },
-        "validation_closed": 0
+        "validation_closed": 1
       }
     },
-    "turn": 11,
-    "minute": "2026-12-23 23:06:00+00:00",
+    "turn": 0,
+    "minute": "2026-12-23 23:07:00+00:00",
     "finalists": [
       "trend",
       "reversion",
