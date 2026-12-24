@@ -7,7 +7,7 @@
   "halted": false,
   "day_halt": false,
   "positions": {},
-  "cursor": "2026-12-24 00:00:00+00:00",
+  "cursor": "2026-12-24 00:15:00+00:00",
   "settings": {
     "mode": "paper",
     "strategy": "trend",
@@ -325,49 +325,31 @@
       },
       "grok_stochastic": {
         "account": {
-          "balance": 199.93821627027333,
-          "equity": 199.64979106442374,
+          "balance": 199.50553518627333,
+          "equity": 199.50553518627333,
           "peak": 201.22598380297995,
           "day_start": 199.93821627027333,
           "day": "2026-12-24",
           "halted": false,
           "day_halt": false,
-          "positions": {
-            "BTC/USD": {
-              "entry": 47018.70138,
-              "qty": 0.0038400000000000005,
-              "stop": 46689.50377825379,
-              "target": 48041.36029091856,
-              "capital": 180.5518132992,
-              "opened": "2026-12-24 00:00:00+00:00"
-            }
-          },
-          "cursor": "2026-12-24 00:00:00+00:00"
+          "positions": {},
+          "cursor": "2026-12-24 00:15:00+00:00"
         },
-        "closed": 35,
+        "closed": 36,
         "start": "2026-11-14 14:45:00+00:00",
         "qualified": "2026-11-22 17:00:00+00:00",
         "validation": {
-          "balance": 200,
-          "equity": 199.7115747941504,
+          "balance": 199.567318916,
+          "equity": 199.567318916,
           "peak": 200,
           "day_start": 200,
           "day": "2026-12-24",
           "halted": false,
           "day_halt": false,
-          "positions": {
-            "BTC/USD": {
-              "entry": 47018.70138,
-              "qty": 0.0038400000000000005,
-              "stop": 46689.50377825379,
-              "target": 48041.36029091856,
-              "capital": 180.5518132992,
-              "opened": "2026-12-24 00:00:00+00:00"
-            }
-          },
-          "cursor": "2026-12-24 00:00:00+00:00"
+          "positions": {},
+          "cursor": "2026-12-24 00:15:00+00:00"
         },
-        "validation_closed": 0
+        "validation_closed": 1
       },
       "grok_confluence": {
         "account": {
@@ -398,8 +380,8 @@
         "validation_closed": 1
       }
     },
-    "turn": 10,
-    "minute": "2026-12-24 00:29:00+00:00",
+    "turn": 11,
+    "minute": "2026-12-24 00:30:00+00:00",
     "finalists": [
       "trend",
       "reversion",
