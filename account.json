@@ -335,35 +335,35 @@
       },
       "grok_confluence": {
         "account": {
-          "balance": 196.71447067887274,
-          "equity": 196.71447067887274,
+          "balance": 195.23971963821975,
+          "equity": 195.23971963821975,
           "peak": 205.561369035196,
           "day_start": 193.09413508856977,
           "day": "2026-12-25",
           "halted": false,
           "day_halt": false,
           "positions": {},
-          "cursor": "2026-12-25 22:00:00+00:00"
+          "cursor": "2026-12-25 22:15:00+00:00"
         },
-        "closed": 51,
+        "closed": 52,
         "start": "2026-11-14 14:45:00+00:00",
         "qualified": "2026-11-21 13:30:00+00:00",
         "validation": {
-          "balance": 203.7484890625261,
-          "equity": 203.7484890625261,
+          "balance": 202.22074388796872,
+          "equity": 202.22074388796872,
           "peak": 203.7484890625261,
           "day_start": 200,
           "day": "2026-12-25",
           "halted": false,
           "day_halt": false,
           "positions": {},
-          "cursor": "2026-12-25 22:00:00+00:00"
+          "cursor": "2026-12-25 22:15:00+00:00"
         },
-        "validation_closed": 1
+        "validation_closed": 2
       }
     },
-    "turn": 11,
-    "minute": "2026-12-25 22:30:00+00:00",
+    "turn": 0,
+    "minute": "2026-12-25 22:31:00+00:00",
     "finalists": [
       "trend",
       "reversion",
