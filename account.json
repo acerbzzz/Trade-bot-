@@ -362,26 +362,17 @@
       },
       "grok_confluence": {
         "account": {
-          "balance": 193.99982228561822,
-          "equity": 194.60234521539778,
+          "balance": 194.4469534208233,
+          "equity": 194.4469534208233,
           "peak": 205.561369035196,
           "day_start": 193.99982228561822,
           "day": "2026-12-27",
           "halted": false,
           "day_halt": false,
-          "positions": {
-            "BTC/USD": {
-              "entry": 49508.14799,
-              "qty": 0.00391,
-              "stop": 49310.29721902502,
-              "target": 50213.122840916985,
-              "capital": 193.5768586409,
-              "opened": "2026-12-27 07:15:00+00:00"
-            }
-          },
-          "cursor": "2026-12-27 12:15:00+00:00"
+          "positions": {},
+          "cursor": "2026-12-27 12:30:00+00:00"
         },
-        "closed": 54,
+        "closed": 55,
         "start": "2026-11-14 14:45:00+00:00",
         "qualified": "2026-11-21 13:30:00+00:00",
         "validation": {
@@ -393,13 +384,13 @@
           "halted": false,
           "day_halt": false,
           "positions": {},
-          "cursor": "2026-12-27 12:15:00+00:00"
+          "cursor": "2026-12-27 12:30:00+00:00"
         },
         "validation_closed": 1
       }
     },
-    "turn": 11,
-    "minute": "2026-12-27 12:54:00+00:00",
+    "turn": 0,
+    "minute": "2026-12-27 12:55:00+00:00",
     "finalists": [
       "trend",
       "reversion",
