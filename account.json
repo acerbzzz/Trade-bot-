@@ -65,48 +65,30 @@
     "cards": {
       "trend": {
         "account": {
-          "balance": 188.2753324825549,
-          "equity": 187.35248037179738,
+          "balance": 186.8646191963783,
+          "equity": 186.8646191963783,
           "peak": 201.050068030383,
           "day_start": 188.2753324825549,
           "day": "2026-12-28",
           "halted": false,
           "day_halt": false,
-          "positions": {
-            "BTC/USD": {
-              "entry": 48841.6481,
-              "qty": 0.0031500000000000005,
-              "stop": 48456.98175323022,
-              "target": 50010.687987231366,
-              "capital": 153.851191515,
-              "opened": "2026-12-28 13:45:00+00:00"
-            }
-          },
-          "cursor": "2026-12-28 14:00:00+00:00"
+          "positions": {},
+          "cursor": "2026-12-28 14:15:00+00:00"
         },
-        "closed": 47,
+        "closed": 48,
         "qualified": "2026-11-22 12:15:00+00:00",
         "validation": {
-          "balance": 200,
-          "equity": 199.021483793673,
+          "balance": 198.50419607116515,
+          "equity": 198.50419607116515,
           "peak": 200,
           "day_start": 200,
           "day": "2026-12-28",
           "halted": false,
           "day_halt": false,
-          "positions": {
-            "BTC/USD": {
-              "entry": 48841.6481,
-              "qty": 0.00334,
-              "stop": 48456.98175323022,
-              "target": 50010.687987231366,
-              "capital": 163.131104654,
-              "opened": "2026-12-28 13:45:00+00:00"
-            }
-          },
-          "cursor": "2026-12-28 14:00:00+00:00"
+          "positions": {},
+          "cursor": "2026-12-28 14:15:00+00:00"
         },
-        "validation_closed": 0
+        "validation_closed": 1
       },
       "reversion": {
         "account": {
@@ -443,8 +425,8 @@
         "validation_closed": 0
       }
     },
-    "turn": 0,
-    "minute": "2026-12-28 14:31:00+00:00",
+    "turn": 1,
+    "minute": "2026-12-28 14:32:00+00:00",
     "finalists": [
       "trend",
       "reversion",
