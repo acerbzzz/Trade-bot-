@@ -19,28 +19,28 @@ One independent paper trial per worker minute. Net P&L includes modeled costs.
 
 | Strategy | Closed | Realized P&L | Shortlisted | Next-day validation P&L |
 |---|---:|---:|---|---:|
-| trend | 50 | $-11.06 | Yes | $+0.00 |
-| reversion | 88 | $-2.85 | Yes | $+0.32 |
-| breakout | 75 | $+0.94 | Yes | $+1.66 |
-| momentum | 76 | $-19.05 | Yes | $+1.42 |
-| relative_strength | 22 | $+8.90 | Yes | $+0.00 |
+| trend | 50 | $-11.06 | Yes | $+3.75 |
+| reversion | 88 | $-2.85 | Yes | $+1.00 |
+| breakout | 75 | $+0.94 | Yes | $+1.15 |
+| momentum | 76 | $-19.05 | Yes | $-1.86 |
+| relative_strength | 22 | $+8.90 | Yes | $+3.74 |
 | vwap_pullback | 57 | $-19.00 | Pending | — |
-| failed_breakdown | 47 | $-15.12 | Yes | $+0.42 |
+| failed_breakdown | 47 | $-15.12 | Yes | $+0.00 |
 | grok_pullback | 48 | $-20.00 | Pending | — |
 | grok_squeeze | 42 | $-12.74 | Pending | — |
-| grok_supertrend | 57 | $+0.19 | Yes | $-1.44 |
-| grok_stochastic | 48 | $-4.98 | Yes | $+0.00 |
-| grok_confluence | 61 | $-3.05 | Yes | $+1.66 |
+| grok_supertrend | 57 | $+0.19 | Yes | $+3.75 |
+| grok_stochastic | 48 | $-4.98 | Yes | $-2.75 |
+| grok_confluence | 61 | $-3.05 | Yes | $+1.85 |
 
 Relative strength trial equity: $208.90. 50/50 BTC–ETH buy-and-hold liquidation value: $165.19.
 
-Validation leader: breakout, grok_confluence
+Validation leader: grok_supertrend
 
 Started with $200 simulated USD. Entries and exits are modeled from candles. No broker orders.
 
 [Refresh history](https://github.com/acerbzzz/Trade-bot-/actions/workflows/forward-paper.yml)
 
-Last successful market check: **2026-12-31 11:04 UTC** · Target interval: 1 minute.
+Last successful market check: **2026-12-31 11:05 UTC** · Target interval: 1 minute.
 Worker started: **2026-12-31 11:00 UTC** · [Worker run](https://github.com/acerbzzz/Trade-bot-/actions/runs/52952366809) · [Restored checkpoint](https://github.com/acerbzzz/Trade-bot-/commit/6c6db987040c1b2ff6585f26ab17fbbc86ffca2c)
 
 [Open phone dashboard](https://ryans-paper-desk.enchantingchili2.chatgpt.site)
