@@ -66,27 +66,45 @@
       "trend": {
         "account": {
           "balance": 188.9361621176034,
-          "equity": 188.9361621176034,
+          "equity": 187.87122113460975,
           "peak": 201.050068030383,
           "day_start": 188.9361621176034,
           "day": "2026-12-31",
           "halted": false,
           "day_halt": false,
-          "positions": {},
-          "cursor": "2026-12-31 22:45:00+00:00"
+          "positions": {
+            "ETH/USD": {
+              "entry": 1605.9516409999999,
+              "qty": 0.09530000000000001,
+              "stop": 1593.1681399560043,
+              "target": 1644.7289122797376,
+              "capital": 153.04719138730002,
+              "opened": "2026-12-31 23:00:00+00:00"
+            }
+          },
+          "cursor": "2026-12-31 23:00:00+00:00"
         },
         "closed": 50,
         "qualified": "2026-11-22 12:15:00+00:00",
         "validation": {
           "balance": 200,
-          "equity": 200,
+          "equity": 198.87248116281157,
           "peak": 200,
           "day_start": 200,
           "day": "2026-12-31",
           "halted": false,
           "day_halt": false,
-          "positions": {},
-          "cursor": "2026-12-31 22:45:00+00:00"
+          "positions": {
+            "ETH/USD": {
+              "entry": 1605.9516409999999,
+              "qty": 0.1009,
+              "stop": 1593.1681399560043,
+              "target": 1644.7289122797376,
+              "capital": 162.0405205769,
+              "opened": "2026-12-31 23:00:00+00:00"
+            }
+          },
+          "cursor": "2026-12-31 23:00:00+00:00"
         },
         "validation_closed": 0
       },
@@ -362,8 +380,8 @@
         "validation_closed": 1
       }
     },
-    "turn": 0,
-    "minute": "2026-12-31 23:17:00+00:00",
+    "turn": 1,
+    "minute": "2026-12-31 23:18:00+00:00",
     "finalists": [
       "trend",
       "reversion",
