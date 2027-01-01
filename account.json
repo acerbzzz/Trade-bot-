@@ -65,48 +65,30 @@
     "cards": {
       "trend": {
         "account": {
-          "balance": 187.80863566428877,
-          "equity": 186.89000233916676,
+          "balance": 186.78074321455716,
+          "equity": 186.78074321455716,
           "peak": 201.050068030383,
           "day_start": 187.80863566428877,
           "day": "2027-01-01",
           "halted": false,
           "day_halt": false,
-          "positions": {
-            "ETH/USD": {
-              "entry": 1601.38027,
-              "qty": 0.09720000000000001,
-              "stop": 1588.968827868135,
-              "target": 1639.208236712945,
-              "capital": 155.65416224400002,
-              "opened": "2027-01-01 00:15:00+00:00"
-            }
-          },
-          "cursor": "2027-01-01 00:45:00+00:00"
+          "positions": {},
+          "cursor": "2027-01-01 01:00:00+00:00"
         },
-        "closed": 51,
+        "closed": 52,
         "qualified": "2026-11-22 12:15:00+00:00",
         "validation": {
-          "balance": 198.80621805729857,
-          "equity": 197.83371425940706,
+          "balance": 197.71804796390987,
+          "equity": 197.71804796390987,
           "peak": 200,
           "day_start": 198.80621805729857,
           "day": "2027-01-01",
           "halted": false,
           "day_halt": false,
-          "positions": {
-            "ETH/USD": {
-              "entry": 1601.38027,
-              "qty": 0.1029,
-              "stop": 1588.968827868135,
-              "target": 1639.208236712945,
-              "capital": 164.782029783,
-              "opened": "2027-01-01 00:15:00+00:00"
-            }
-          },
-          "cursor": "2027-01-01 00:45:00+00:00"
+          "positions": {},
+          "cursor": "2027-01-01 01:00:00+00:00"
         },
-        "validation_closed": 1
+        "validation_closed": 2
       },
       "reversion": {
         "account": {
@@ -398,8 +380,8 @@
         "validation_closed": 1
       }
     },
-    "turn": 0,
-    "minute": "2027-01-01 01:17:00+00:00",
+    "turn": 1,
+    "minute": "2027-01-01 01:18:00+00:00",
     "finalists": [
       "trend",
       "reversion",
