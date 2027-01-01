@@ -7,7 +7,7 @@
   "halted": false,
   "day_halt": false,
   "positions": {},
-  "cursor": "2027-01-01 17:45:00+00:00",
+  "cursor": "2027-01-01 18:00:00+00:00",
   "settings": {
     "mode": "paper",
     "strategy": "trend",
@@ -298,49 +298,31 @@
       },
       "grok_supertrend": {
         "account": {
-          "balance": 199.19245557114675,
-          "equity": 198.35340458840687,
+          "balance": 197.70073404691493,
+          "equity": 197.70073404691493,
           "peak": 207.33216672122302,
           "day_start": 198.6923227763867,
           "day": "2027-01-01",
           "halted": false,
           "day_halt": false,
-          "positions": {
-            "BTC/USD": {
-              "entry": 49344.498909999995,
-              "qty": 0.0037800000000000004,
-              "stop": 49013.739475103306,
-              "target": 50380.94994410416,
-              "capital": 186.5222058798,
-              "opened": "2027-01-01 17:15:00+00:00"
-            }
-          },
-          "cursor": "2027-01-01 17:45:00+00:00"
+          "positions": {},
+          "cursor": "2027-01-01 18:00:00+00:00"
         },
-        "closed": 59,
+        "closed": 60,
         "start": "2026-11-14 14:45:00+00:00",
         "qualified": "2026-11-15 18:15:00+00:00",
         "validation": {
-          "balance": 200,
-          "equity": 199.156509594071,
+          "balance": 198.50038576929077,
+          "equity": 198.50038576929077,
           "peak": 200,
           "day_start": 200,
           "day": "2027-01-01",
           "halted": false,
           "day_halt": false,
-          "positions": {
-            "BTC/USD": {
-              "entry": 49344.498909999995,
-              "qty": 0.0038000000000000004,
-              "stop": 49013.739475103306,
-              "target": 50380.94994410416,
-              "capital": 187.509095858,
-              "opened": "2027-01-01 17:15:00+00:00"
-            }
-          },
-          "cursor": "2027-01-01 17:45:00+00:00"
+          "positions": {},
+          "cursor": "2027-01-01 18:00:00+00:00"
         },
-        "validation_closed": 0
+        "validation_closed": 1
       },
       "grok_stochastic": {
         "account": {
@@ -417,8 +399,8 @@
         "validation_closed": 1
       }
     },
-    "turn": 9,
-    "minute": "2027-01-01 18:14:00+00:00",
+    "turn": 10,
+    "minute": "2027-01-01 18:15:00+00:00",
     "finalists": [
       "trend",
       "reversion",
