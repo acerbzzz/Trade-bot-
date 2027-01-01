@@ -353,53 +353,35 @@
       },
       "grok_confluence": {
         "account": {
-          "balance": 195.46998787190535,
-          "equity": 194.64313518366754,
+          "balance": 194.1463542230361,
+          "equity": 194.1463542230361,
           "peak": 205.561369035196,
           "day_start": 195.46998787190535,
           "day": "2027-01-01",
           "halted": false,
           "day_halt": false,
-          "positions": {
-            "ETH/USD": {
-              "entry": 1622.116489,
-              "qty": 0.12040000000000001,
-              "stop": 1613.2242497032391,
-              "target": 1651.2372532645966,
-              "capital": 195.30282527560001,
-              "opened": "2027-01-01 13:30:00+00:00"
-            }
-          },
-          "cursor": "2027-01-01 14:00:00+00:00"
+          "positions": {},
+          "cursor": "2027-01-01 14:15:00+00:00"
         },
-        "closed": 62,
+        "closed": 63,
         "start": "2026-11-14 14:45:00+00:00",
         "qualified": "2026-11-21 13:30:00+00:00",
         "validation": {
-          "balance": 200,
-          "equity": 199.15391817947759,
+          "balance": 198.64558417325006,
+          "equity": 198.64558417325006,
           "peak": 200,
           "day_start": 200,
           "day": "2027-01-01",
           "halted": false,
           "day_halt": false,
-          "positions": {
-            "ETH/USD": {
-              "entry": 1622.116489,
-              "qty": 0.1232,
-              "stop": 1613.2242497032391,
-              "target": 1651.2372532645966,
-              "capital": 199.8447514448,
-              "opened": "2027-01-01 13:30:00+00:00"
-            }
-          },
-          "cursor": "2027-01-01 14:00:00+00:00"
+          "positions": {},
+          "cursor": "2027-01-01 14:15:00+00:00"
         },
-        "validation_closed": 0
+        "validation_closed": 1
       }
     },
-    "turn": 11,
-    "minute": "2027-01-01 14:40:00+00:00",
+    "turn": 0,
+    "minute": "2027-01-01 14:41:00+00:00",
     "finalists": [
       "trend",
       "reversion",
