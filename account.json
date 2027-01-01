@@ -7,7 +7,7 @@
   "halted": false,
   "day_halt": false,
   "positions": {},
-  "cursor": "2027-01-01 00:00:00+00:00",
+  "cursor": "2027-01-01 00:15:00+00:00",
   "settings": {
     "mode": "paper",
     "strategy": "trend",
@@ -53,14 +53,12 @@
   },
   "signals": {
     "BTC/USD": false,
-    "ETH/USD": true
+    "ETH/USD": false
   },
   "closed": 67,
   "strategy_signals": {
     "BTC/USD": [],
-    "ETH/USD": [
-      "trend"
-    ]
+    "ETH/USD": []
   },
   "strategy_trials": {
     "start": "2026-11-14 14:45:00+00:00",
@@ -68,27 +66,45 @@
       "trend": {
         "account": {
           "balance": 187.80863566428877,
-          "equity": 187.80863566428877,
+          "equity": 187.58498233916677,
           "peak": 201.050068030383,
           "day_start": 187.80863566428877,
           "day": "2027-01-01",
           "halted": false,
           "day_halt": false,
-          "positions": {},
-          "cursor": "2027-01-01 00:00:00+00:00"
+          "positions": {
+            "ETH/USD": {
+              "entry": 1601.38027,
+              "qty": 0.09720000000000001,
+              "stop": 1588.968827868135,
+              "target": 1639.208236712945,
+              "capital": 155.65416224400002,
+              "opened": "2027-01-01 00:15:00+00:00"
+            }
+          },
+          "cursor": "2027-01-01 00:15:00+00:00"
         },
         "closed": 51,
         "qualified": "2026-11-22 12:15:00+00:00",
         "validation": {
           "balance": 198.80621805729857,
-          "equity": 198.80621805729857,
+          "equity": 198.56944925940707,
           "peak": 200,
           "day_start": 198.80621805729857,
           "day": "2027-01-01",
           "halted": false,
           "day_halt": false,
-          "positions": {},
-          "cursor": "2027-01-01 00:00:00+00:00"
+          "positions": {
+            "ETH/USD": {
+              "entry": 1601.38027,
+              "qty": 0.1029,
+              "stop": 1588.968827868135,
+              "target": 1639.208236712945,
+              "capital": 164.782029783,
+              "opened": "2027-01-01 00:15:00+00:00"
+            }
+          },
+          "cursor": "2027-01-01 00:15:00+00:00"
         },
         "validation_closed": 1
       },
@@ -382,8 +398,8 @@
         "validation_closed": 1
       }
     },
-    "turn": 0,
-    "minute": "2027-01-01 00:29:00+00:00",
+    "turn": 1,
+    "minute": "2027-01-01 00:30:00+00:00",
     "finalists": [
       "trend",
       "reversion",
