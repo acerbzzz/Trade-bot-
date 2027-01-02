@@ -102,10 +102,22 @@
           "halted": false,
           "day_halt": false,
           "positions": {},
-          "cursor": "2027-01-02 11:00:00+00:00"
+          "cursor": "2027-01-02 11:15:00+00:00"
         },
         "closed": 94,
-        "qualified": "2026-11-17 11:45:00+00:00"
+        "qualified": "2026-11-17 11:45:00+00:00",
+        "validation": {
+          "balance": 200,
+          "equity": 200,
+          "peak": 200,
+          "day_start": 200,
+          "day": "2027-01-02",
+          "halted": false,
+          "day_halt": false,
+          "positions": {},
+          "cursor": "2027-01-02 11:15:00+00:00"
+        },
+        "validation_closed": 0
       },
       "breakout": {
         "account": {
@@ -286,8 +298,8 @@
         "qualified": "2026-11-21 13:30:00+00:00"
       }
     },
-    "turn": 1,
-    "minute": "2027-01-02 11:30:00+00:00",
+    "turn": 2,
+    "minute": "2027-01-02 11:31:00+00:00",
     "finalists": [
       "trend",
       "reversion",
